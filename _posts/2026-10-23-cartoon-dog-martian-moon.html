@@ -1,0 +1,483 @@
+---
+title: A Cartoon Dog Is on Its Way to a Martian Moon
+date: 2026-10-23
+categories: space-tech, human-exploration
+layout: null
+permalink: /2026/10/23/cartoon-dog-martian-moon/
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>A Cartoon Dog Is on Its Way to a Martian Moon - Orbit Insights</title>
+  <style>
+    :root {
+      --dark-bg: #0f0f0f;
+      --card-bg: #1a1a2e;
+      --accent: #00f2f2;
+      --accent-light: #00e6e6;
+      --text: #e0e0e0;
+      --text-muted: #aaaaaa;
+      --border: #2a3f5f;
+      --code-bg: #0d0d1f;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: var(--dark-bg);
+      color: var(--text);
+      font-family: 'Segoe UI', sans-serif;
+      line-height: 1.8;
+    }
+
+    .stars {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .star {
+      position: absolute;
+      width: 2px;
+      height: 2px;
+      background: #fff;
+      border-radius: 50%;
+    }
+
+    .star.slow { animation: twinkle-slow 3s infinite alternate; }
+    .star.medium { animation: twinkle-medium 2s infinite alternate; }
+    .star.fast { animation: twinkle-fast 1.2s infinite alternate; }
+    .star.large { width: 3px; height: 3px; }
+
+    @keyframes twinkle-slow { 0% { opacity: 0.1; } 100% { opacity: 0.5; } }
+    @keyframes twinkle-medium { 0% { opacity: 0.15; } 100% { opacity: 0.4; } }
+    @keyframes twinkle-fast { 0% { opacity: 0.2; } 100% { opacity: 0.45; } }
+
+    .container {
+      position: relative;
+      z-index: 1;
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 2rem;
+    }
+
+    header {
+      margin-bottom: 2rem;
+      padding-bottom: 2rem;
+      border-bottom: 2px solid var(--border);
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      color: var(--accent);
+      margin-bottom: 0.5rem;
+      text-shadow: 0 0 10px rgba(0, 242, 242, 0.3);
+    }
+
+    .meta {
+      display: flex;
+      gap: 2rem;
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+
+    .meta span { display: flex; align-items: center; gap: 0.5rem; }
+
+    .content h2 {
+      font-size: 1.6rem;
+      color: var(--accent-light);
+      margin: 2.5rem 0 1rem;
+      line-height: 1.3;
+    }
+
+    .content p { margin-bottom: 1.2rem; }
+    .content a { color: var(--accent); text-decoration: none; }
+    .content a:hover { text-decoration: underline; }
+
+    .highlight-box {
+      background: linear-gradient(135deg, rgba(0, 242, 242, 0.08), rgba(26, 26, 46, 0.6));
+      border-left: 4px solid var(--accent);
+      padding: 1.5rem;
+      margin: 2rem 0;
+      border-radius: 8px;
+      font-size: 1.05rem;
+    }
+
+    .highlight-box strong { color: var(--accent); }
+
+    footer {
+      margin-top: 3rem;
+      padding-top: 2rem;
+      border-top: 1px solid var(--border);
+      text-align: center;
+      color: var(--text-muted);
+    }
+
+    .back-link {
+      display: inline-block;
+      color: var(--accent);
+      text-decoration: none;
+      margin-bottom: 2rem;
+      transition: all 0.2s ease;
+    }
+
+    .back-link:hover { margin-right: -5px; color: var(--accent-light); }
+
+    strong { color: var(--accent-light); }
+
+    @media (max-width: 768px) {
+      .container { padding: 1rem; }
+      header h1 { font-size: 1.8rem; }
+      .meta { flex-direction: column; gap: 0.5rem; }
+    }
+
+    /* --- article media, collapsible depth, and poll --- */
+    figure { margin: 2.2rem 0; }
+    figure img { width: 100%; height: auto; display: block; border-radius: 10px;
+                 border: 1px solid var(--border); }
+    figcaption { font-size: 0.82rem; color: var(--text-muted); margin-top: 0.6rem;
+                 line-height: 1.5; }
+    figcaption a { color: var(--accent); text-decoration: none; }
+    .flight-card { background: var(--card-bg); border: 1px solid var(--border);
+                   border-radius: 10px; padding: 1.2rem 1.4rem; margin: 1.8rem 0; }
+    .flight-card ul { margin: 0; padding-left: 1.1rem; }
+    .flight-card li { margin-bottom: 0.55rem; }
+    details { background: var(--card-bg); border: 1px solid var(--border);
+              border-radius: 10px; padding: 0.9rem 1.2rem; margin: 1.1rem 0; }
+    details summary { cursor: pointer; font-weight: 600; color: var(--accent);
+                      list-style: none; }
+    details summary::-webkit-details-marker { display: none; }
+    details summary:before { content: "\25B8 "; }
+    details[open] summary:before { content: "\25BE "; }
+    details p { margin-top: 0.9rem; }
+    .poll { background: var(--card-bg); border: 1px solid var(--accent);
+            border-radius: 12px; padding: 1.4rem 1.5rem; margin: 2.4rem 0; }
+    .poll h3 { margin: 0 0 0.4rem; color: var(--accent); font-size: 1.15rem; }
+    .poll-sub { font-size: 0.9rem; color: var(--text-muted); margin: 0 0 1.1rem; }
+    .poll-btn { display: block; width: 100%; text-align: left; margin-bottom: 0.55rem;
+                padding: 0.7rem 1rem; background: #0d0d1f; color: var(--text);
+                border: 1px solid var(--border); border-radius: 8px;
+                font-size: 0.95rem; cursor: pointer; font-family: inherit;
+                transition: border-color 0.15s, background 0.15s; }
+    .poll-btn:hover { border-color: var(--accent); }
+    .poll-btn:disabled { cursor: default; opacity: 0.75; }
+    .poll-row { margin-bottom: 0.7rem; font-size: 0.92rem; }
+    .poll-bar { height: 9px; background: #0d0d1f; border-radius: 5px;
+                overflow: hidden; margin-top: 0.3rem; }
+    .poll-fill { height: 100%; background: var(--accent); width: 0; }
+    .poll-note { font-size: 0.82rem; color: var(--text-muted); margin: 0.9rem 0 0; }
+    .poll-mine { color: var(--accent); font-weight: 600; }
+  </style>
+</head>
+<body>
+  <div class="stars">
+    <div class="star slow" style="top: 10%; left: 5%;"></div>
+    <div class="star fast large" style="top: 15%; left: 25%; animation-delay: 0.5s;"></div>
+    <div class="star medium" style="top: 12%; left: 45%; animation-delay: 1s;"></div>
+    <div class="star slow" style="top: 18%; left: 70%; animation-delay: 1.5s;"></div>
+    <div class="star fast" style="top: 10%; left: 85%; animation-delay: 0.2s;"></div>
+
+    <div class="star medium" style="top: 35%; left: 15%; animation-delay: 2s;"></div>
+    <div class="star slow large" style="top: 40%; left: 35%; animation-delay: 2.5s;"></div>
+    <div class="star fast" style="top: 32%; left: 55%; animation-delay: 1.2s;"></div>
+    <div class="star medium" style="top: 45%; left: 75%; animation-delay: 0.8s;"></div>
+    <div class="star slow" style="top: 38%; left: 90%; animation-delay: 3s;"></div>
+
+    <div class="star fast" style="top: 62%; left: 10%; animation-delay: 1.8s;"></div>
+    <div class="star medium" style="top: 70%; left: 30%; animation-delay: 2.2s;"></div>
+    <div class="star slow large" style="top: 65%; left: 50%; animation-delay: 3.5s;"></div>
+    <div class="star fast" style="top: 75%; left: 68%; animation-delay: 0.6s;"></div>
+    <div class="star medium" style="top: 60%; left: 85%; animation-delay: 1.4s;"></div>
+
+    <div class="star slow" style="top: 88%; left: 20%; animation-delay: 2.8s;"></div>
+    <div class="star fast large" style="top: 90%; left: 75%; animation-delay: 0.9s;"></div>
+  </div>
+
+  <div class="container">
+    <a href="/" class="back-link">← Back to Orbit Insights</a>
+
+    <header>
+      <h1>🐕 A Cartoon Dog Is on Its Way to a Martian Moon</h1>
+      <div class="meta">
+        <span>📅 October 23, 2026</span>
+        <span>📂 The Frontier Nobody Watches</span>
+      </div>
+    </header>
+
+    <div class="content">
+      <p style="font-size: 1.1rem; font-style: italic; color: var(--text-muted); margin-bottom: 2rem;">
+        On Friday afternoon, NASA held a press conference to explain how it plans to get astronauts back to the Moon. Three days earlier, before dawn on the other side of the world, Japan launched the most ambitious mission in space right now — to land on a Martian moon and bring a piece of it home. Almost nobody noticed. That's the pattern, and it's the whole subject of this newsletter.
+      </p>
+
+      <h2>The short version</h2>
+
+      <div class="flight-card">
+        <ul>
+          <li><strong>What launched:</strong> JAXA's <strong>Martian Moons eXploration (MMX)</strong> lifted off aboard an H-3 rocket (Flight 10) from Tanegashima Space Center at <strong>04:41:03 JST on October 20, 2026</strong>. Separation was confirmed 71 minutes and 13 seconds later; by October 21 JAXA had confirmed the spacecraft was healthy and through its critical operations phase — solar arrays out, attitude control established.</li>
+          <li><strong>The goal:</strong> to be the first spacecraft to orbit <strong>Phobos</strong>, land on it, and bring surface material back to Earth — <strong>at least 10 grams</strong>, delivered to the Australian desert in <strong>2031</strong>.</li>
+          <li><strong>The price:</strong> about <strong>$578 million</strong> across five agencies — Japan <strong>$350M</strong>, NASA <strong>$87M</strong>, France (CNES) <strong>$68M</strong>, Germany (DLR) <strong>$56M</strong>, ESA <strong>$17M</strong>.</li>
+          <li><strong>The target:</strong> a lumpy rock roughly <strong>22 km across</strong>, orbiting just <strong>6,000 km</strong> above Mars — closer to its planet than any other known moon. No spacecraft has ever reached it, or its smaller twin, Deimos.</li>
+          <li><strong>The passengers:</strong> a <strong>23 kg</strong> Franco-German rover named <strong>Idefix</strong> — after the dog in the <em>Asterix</em> comics — plus two <strong>NHK Super Hi-Vision cameras</strong> that will shoot the first 8K images of the Mars system.</li>
+          <li><strong>The race:</strong> China plans its own Mars sample-return launch in <strong>2028</strong>, targeting samples back in <strong>2031</strong> too. NASA is still deciding how to retrieve the sample tubes Perseverance has already filled.</li>
+        </ul>
+      </div>
+
+      <figure>
+        <img src="/assets/images/2026-10-23/h3-launch-tanegashima.jpg" alt="An H-3 rocket lifting off from the Yoshinobu launch complex at Tanegashima Space Center">
+        <figcaption>A Japanese H-3 lifts off from the Yoshinobu launch complex at Tanegashima Space Center. MMX flew on H-3 Flight 10 from the same spaceport on October 20, 2026. <a href="https://commons.wikimedia.org/wiki/File:U_S_,_Japan_launch_the_QZSS-HP_in_first_bilateral_national_security_space_cooperation_effort_(8853513).jpg">Senior Airman Jacob Wood / U.S. Air Force</a>, public domain</figcaption>
+      </figure>
+
+      <div class="highlight-box">
+        <strong>Here's the thesis:</strong> the loudest space story this week was a plan. The one that actually moved was the one that left the ground. And this is what keeps getting missed about the next era of space — the countries making the most progress aren't the ones with the biggest rockets or the loudest announcements. They're the ones that turned sample return into something they can just <em>do</em>. Japan is now on its third attempt at it, and this time the cargo includes a comic-book dog, a German spectrometer, and a camera crew from a public broadcaster.
+      </div>
+
+      <h2>The week's loudest story was a schedule</h2>
+
+      <p>
+        On Friday, NASA finally laid out — in full, for the first time — how it intends to put people back on the lunar surface. It's genuinely good reporting material, and it's a real change in the architecture.
+      </p>
+
+      <p>
+        <strong>Artemis III</strong>, now a low-Earth-orbit demonstration, would send four astronauts up to dock and undock with experimental landers from <strong>both</strong> SpaceX and Blue Origin, by "summer" 2027. <strong>Artemis IV</strong>, an actual landing, is still penciled in for 2028. Blue Origin's revised plan drops vehicle-to-vehicle refueling and uses four New Glenn launches plus three transfer stages. SpaceX would refuel a Starship lander in low-Earth orbit, then dock with Orion in high-Earth orbit.
+      </p>
+
+      <p>
+        NASA is also working with United Launch Alliance on an "extended" Centaur V upper stage — a fix for the fact that <strong>Orion has never had enough propulsion to reach low lunar orbit</strong>. That gap quietly shaped years of program design around it. "Getting Orion to low-lunar orbit means solving propulsion and spacecraft integration problems that were left unaddressed for far too long," administrator Jared Isaacman said Friday.
+      </p>
+
+      <p>
+        There's still no agreed number for how many tanker flights a Starship lunar landing needs. NASA's own safety panel said "about 22" on Thursday. Elon Musk said 6 to 8. NASA declined to commit, calling Musk's figure the "ultimate potential end state." CNN's headline called the whole thing <em>"the most complicated launch campaign ever."</em>
+      </p>
+
+      <p>
+        All of that is real and it matters. But look at the verbs: <em>anticipate</em>, <em>tracking toward</em>, <em>intend to</em>. It's a description of work not yet done, by agencies that have spent a decade describing work not yet done. MMX is a spacecraft that left.
+      </p>
+
+      <h2>Nobody has ever touched Phobos</h2>
+
+      <figure>
+        <img src="/assets/images/2026-10-23/phobos-mro-colour.jpg" alt="Colour image of Phobos, a grey lumpy moon of Mars">
+        <figcaption>Phobos, the larger of Mars' two moons, photographed by the Mars Reconnaissance Orbiter's HiRISE camera. It's about 22 km across, pocked by a crater some 9 km wide, and no spacecraft has ever landed on it. <a href="https://commons.wikimedia.org/wiki/File:Phobos_colour_2008.jpg">NASA / JPL-Caltech / University of Arizona</a>, public domain</figcaption>
+      </figure>
+
+      <p>
+        Phobos is named after the Greek personification of fear. Its companion, Deimos, is dread. They're the twin sons of Ares — Mars, in Roman terms — which tells you something about how unnerving ancient astronomers found a pair of dark rocks sliding across the night sky in the wrong direction.
+      </p>
+
+      <p>
+        What we actually know about Phobos is thin, because almost everything we've learned came from spacecraft that were there to look at Mars and happened to glance over. It's a mean radius of about 11 km. It orbits closer to its planet than any other known moon — high enough to skim the Martian atmosphere's edge, low enough that it laps the planet's rotation. And it's marked by <strong>Stickney</strong>, a crater 9 km across on a body only 22 km wide. Roughly a fifth of the whole moon's width, punched into one side of it.
+      </p>
+
+      <p>
+        The question MMX is built to answer is embarrassingly basic: <strong>where did these two moons come from?</strong> There are two leading stories. Either they're asteroids that wandered too close and got captured by Mars' gravity — or they're the debris of an enormous impact, re-formed in orbit out of what used to be Martian surface.
+      </p>
+
+      <p>
+        That second story is why this sample is worth so much. If Phobos is impact debris, then Phobos is made of Mars — and bits of Mars have almost certainly landed on it since, blasted off the planet by later impacts. One scoop of dust from a Martian moon could answer two questions at once. As NASA's acting planetary science director Lindsay Hays put it, the findings will help shape future Mars missions, including crewed ones.
+      </p>
+
+      <h2>The rover is named after a comic-book dog</h2>
+
+      <figure>
+        <img src="/assets/images/2026-10-23/idefix-rover-folded.jpg" alt="The Idefix rover, folded for launch, sitting on its separation mechanism">
+        <figcaption>The flight model of the Idefix rover, folded for launch. Germany's DLR built the structure and locomotion; France's CNES built the cameras, avionics, power and comms. <a href="https://commons.wikimedia.org/wiki/File:MMX_Rover_%22IDEFIX%22_folded.jpg">Ebottlaender / Wikimedia Commons</a>, CC BY-SA 4.0</figcaption>
+      </figure>
+
+      <p>
+        Here's the part I can't stop thinking about. That unmanned rover riding to a Martian moon is named <strong>Idefix</strong> — Idéfix in French, Dogmatix in English — after Obelix's tiny white terrier in the <em>Asterix</em> comics.
+      </p>
+
+      <p>
+        It isn't a cute accident. The name was announced at the 2023 Paris Air Show, chosen deliberately to echo <strong>Asterix</strong>, the name of France's very first satellite. And the choice lands in both countries paying for the hardware: of the roughly 350 million <em>Asterix</em> albums sold worldwide, about 130 million are French and 120 million German.
+      </p>
+
+      <p>
+        Which means the mascot for Europe's contribution to a Japanese mission to a Martian moon is <strong>a dog from a comic about one small village that refuses to be absorbed by the Roman Empire</strong>. That comic is the underdog as a national myth — a story about how the small and stubborn outlast the enormous and certain.
+      </p>
+
+      <p>
+        I don't think that's a coincidence, and I don't think it's just branding either. A 23 kg rover from two mid-sized European countries, hitching a ride on a Japanese spacecraft, to a moon neither of them could afford to reach alone, named after a cartoon dog that never lost a fight. That's the actual shape of how exploration gets done now. Nobody in this story is the superpower. That's the point.
+      </p>
+
+      <h2>The cameraman is a broadcaster</h2>
+
+      <figure>
+        <img src="/assets/images/2026-10-23/phobos-over-mars.png" alt="Phobos, a dark irregular moon, crossing in front of the cloud-streaked disc of Mars">
+        <figcaption>Phobos crossing in front of Mars, photographed by ESA's Mars Express. The moon orbits just 6,000 km above the surface. <a href="https://commons.wikimedia.org/wiki/File:Phobos_over_Mars_-_ESA_Mars_Express_(52682839964).png">ESA / DLR / FU Berlin / Andrea Luck</a>, CC BY 3.0</figcaption>
+      </figure>
+
+      <p>
+        MMX is carrying two cameras built by <strong>NHK</strong> — Japan's public broadcaster, funded by household reception fees. An 8K camera facing forward, a 4K camera facing sideways. They'll capture the first ultra-high-definition images of Mars and its moons ever taken at close range.
+      </p>
+
+      <p>
+        Here's the detail I love most: because deep-space bandwidth is precious, the full-resolution originals won't be transmitted at all. They'll be stored on a recorder <strong>inside the return capsule</strong> and physically carried back to Earth in 2031 — flown home as cargo, on a hard drive, in a box that lands in the Australian outback.
+      </p>
+
+      <p>
+        NHK has been doing this since it broadcast live from a space shuttle in 1992 — high-definition film from the Kaguya lunar orbiter, 4K from the ISS, the Hayabusa2 asteroid landing. Now it's sending a film crew's worth of capability 300 million kilometres away, on a spacecraft built by an agency it has no authority over, to document a landing on a moon no human has seen up close.
+      </p>
+
+      <details>
+        <summary>What the rover actually has to survive</summary>
+        <p>
+          <strong>The drop.</strong> Around the turn of 2028/29, MMX will release Idefix from roughly <strong>40 to 100 metres</strong> above Phobos, into a landing zone about 100 metres across. There is no retro-rocket and no parachute. It hits unbraked.
+        </p>
+        <p>
+          <strong>The bounce.</strong> Phobos' gravity is roughly one two-thousandth of Earth's, so the rover doesn't so much land as rebound — it may bounce for several minutes before it stops. Then it has to right itself from whatever orientation it happens to be in, using its own wheels, and deploy four solar panels. If it can't, the mission is over: it won't generate the power to keep its computer and instruments warm.
+        </p>
+        <p>
+          <strong>The crawl.</strong> Once those panels are out, the rover can't right itself again. Which is why it drives at about <strong>one millimetre per second</strong>. The French space agency's Julien Baroukh calls it a "scout for safety" — it creeps ahead of the mothership, checking whether the ground is powder or rubble, so the lander doesn't set down somewhere it can't get back up from.
+        </p>
+        <p>
+          <strong>The impossible test.</strong> You can't rehearse this on Earth. A faithful test rover would have to weigh two thousand times less. DLR built a simulation instead, and hopes.
+        </p>
+        <p>
+          <strong>The clock.</strong> A Phobos day is about seven hours, with temperature swings over 200 °C. The rover needs to bank at least 60 watt-hours per day just to stay warm. It has 100 days. Then the mothership lands, drills two centimetres down, vacuums up its 10 grams in roughly two hours, and leaves. Two control centres — Toulouse and Cologne — will swap the job weekly, and every command has to be relayed through the MMX spacecraft, because the rover cannot talk to Earth directly.
+        </p>
+      </details>
+
+      <h2>Japan failed at Mars first. Then it got very good at this.</h2>
+
+      <p>
+        In July 1998, Japan launched its first Mars mission, <strong>Nozomi</strong>. A defective thruster valve during an Earth flyby left it short of the velocity it needed, and after years of improvised rescue attempts, JAXA abandoned Mars orbit insertion in December 2003. Nozomi is still out there — an artificial planet circling the Sun on an orbit near Mars'. It got closer to the red planet than any Japanese spacecraft for the next two decades.
+      </p>
+
+      <p>
+        Then the same agency quietly became <strong>the only organisation on Earth that has ever brought back material from an asteroid</strong>. Twice. Hayabusa returned samples from Itokawa in 2010. Hayabusa2 brought back material from Ryugu in 2020. Ask ten people on the street about either mission and you'll get nine blank looks and one person who's about to tell you about the SpaceX launch they watched.
+      </p>
+
+      <p>
+        That asymmetry is the thing worth sitting with. Sample return is the highest-value work in planetary science — it's the difference between sending instruments to guess and putting a rock in a laboratory — and it is almost perfectly invisible to the culture that allegedly can't stop thinking about space.
+      </p>
+
+      <h2>The honest part</h2>
+
+      <p>
+        I'm not going to pretend this is a sure thing, because the record here is genuinely grim. Russia tried Phobos three times and failed all three. The moon's surface is barely characterised — that's the entire reason the rover goes first. If Idefix sinks into powdery regolith or wedges between two rocks, all bets are off, and there's nobody to go fix it.
+      </p>
+
+      <p>
+        There's also the schedule. MMX was originally aimed at a 2024 launch and slipped to 2026. Five-year sample-return timelines have a habit of becoming six.
+      </p>
+
+      <p>
+        And the payoff will sound absurd if you're used to measuring space in rocket launches: <strong>10 grams of dust</strong>. One third of an ounce. I'd argue that's the wrong way to count it, because the returns compound — 10 grams of Phobos would rewrite our understanding of how the Martian system formed, and that shapes every mission that follows, crewed ones included. But a headline that says "Japan launched a spacecraft to collect one third of an ounce of dirt" is not going to trend.
+      </p>
+
+      <p>
+        There's one more honest note: Japan isn't guaranteed to get there first. China plans to launch its own Mars sample return in 2028, with samples back in 2031 — the same year. And NASA, which has more than 30 sample tubes already cached on Mars by Perseverance, is still debating how to go and collect them.
+      </p>
+
+      <p>
+        The agency with the loudest moon program in the world is currently losing a sample-return race to two countries that never mention it out loud.
+      </p>
+
+      <div class="poll" id="poll">
+        <h3>Who actually gets Martian material back to Earth first?</h3>
+        <p class="poll-sub">Four outcomes. Pick the one you think is most likely.</p>
+        <div id="pollOpts"></div>
+        <div id="pollResults" class="poll-results" hidden></div>
+        <p class="poll-note" id="pollNote">One vote per reader, counted live.</p>
+      </div>
+
+      <h2>One last thing</h2>
+
+      <p>
+        The image I can't shake is Nozomi — a failed probe, drifting around the Sun for twenty-three years near the orbit of the planet it was supposed to study.
+      </p>
+
+      <p>
+        Twenty-eight years after that failure, the same agency launched a spacecraft to land on a Martian moon and bring a piece of it home, with a comic-book dog riding along and a public broadcaster filming the descent in 8K.
+      </p>
+
+      <p>
+        Nobody gets good at space by announcing that they're good at space. They get good at it by failing in public, quietly fixing the valve, and coming back before anyone in the room is paying attention. Which is, more or less, the only reliable pattern I've found in this whole beat.
+      </p>
+
+      <p>
+        So here's my question this week: <strong>when those samples finally land in 2031 — whoever brings them back — do you think we'll treat it like the Moon landings, or like the asteroid dust almost nobody remembers?</strong> Reply and let me know. I read every response.
+      </p>
+
+
+<script>
+(function () {
+  var NS = "orbitinsights-2026-10-23";
+  var BASE = "https://abacus.jasoncameron.dev";
+  var OPTS = [
+    ["japan", "Japan — MMX lands on Phobos and brings the samples home in 2031"],
+    ["china", "China — its Mars sample return gets there first"],
+    ["nasa", "NASA — Perseverance's cached tubes get retrieved after all"],
+    ["slip", "None of them — every timeline slips past 2031"]
+  ];
+  var box = document.getElementById("pollOpts");
+  var res = document.getElementById("pollResults");
+  var note = document.getElementById("pollNote");
+  var voted = null;
+  try { voted = localStorage.getItem("oi_poll_" + NS); } catch (e) {}
+
+  function render(opts) {
+    var total = opts.reduce(function (a, o) { return a + o.n; }, 0) || 1;
+    var html = "";
+    opts.forEach(function (o) {
+      var pct = Math.round(100 * o.n / total);
+      html += '<div class="poll-row"><div>' + o.label +
+        ' — <strong>' + pct + '%</strong>' +
+        (voted === o.key ? ' <span class="poll-mine">(your pick)</span>' : '') +
+        '</div><div class="poll-bar"><div class="poll-fill" style="width:' + pct + '%"></div></div></div>';
+    });
+    html += '<div class="poll-note">' + total + ' vote' + (total === 1 ? '' : 's') + ' so far.</div>';
+    res.innerHTML = html;
+    res.hidden = false;
+  }
+
+  function load() {
+    Promise.all(OPTS.map(function (o) {
+      return fetch(BASE + "/get/" + NS + "/" + o[0])
+        .then(function (r) { return r.json(); })
+        .then(function (d) { return { key: o[0], label: o[1], n: (d.value || 0) }; })
+        .catch(function () { return { key: o[0], label: o[1], n: 0 }; });
+    })).then(render).catch(function () {
+      note.textContent = "Poll is unreachable right now — reply to this email with your pick and I'll count it.";
+    });
+  }
+
+  function vote(key) {
+    fetch(BASE + "/hit/" + NS + "/" + key).catch(function () {});
+    voted = key;
+    try { localStorage.setItem("oi_poll_" + NS, key); } catch (e) {}
+    box.innerHTML = "";
+    load();
+  }
+
+  OPTS.forEach(function (o) {
+    var b = document.createElement("button");
+    b.className = "poll-btn";
+    b.textContent = o[1];
+    b.onclick = function () { vote(o[0]); };
+    box.appendChild(b);
+  });
+
+  if (voted) { box.innerHTML = '<div class="poll-note">You already voted — here\'s where it stands.</div>'; }
+  load();
+})();
+</script>
+</div>
+
+    <footer>
+      <p style="margin-bottom: 1rem;"><strong>💡 Want to see the patterns before they become obvious?</strong> <a href="/subscribe" style="color: var(--accent);">Join our newsletter →</a> I track the edges where space technology becomes infrastructure, where the money actually goes, and which missions the headlines walk straight past. Every Friday, insights that mainstream tech news completely misses.</p>
+      <p style="margin-top: 1rem; font-size: 0.9rem; color: var(--text-muted);">&copy; 2026 Orbit Insights. Exploring the cosmos, one insight at a time.</p>
+    </footer>
+  </div>
+</body>
+</html>
