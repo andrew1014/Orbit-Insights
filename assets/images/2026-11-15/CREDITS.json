@@ -1,0 +1,46 @@
+[
+  {
+    "file": "vulcan-launch.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:ULA%27s_Vulcan_VC2S_rocket_launch_(8192438).jpg",
+    "license": "Public domain (U.S. Space Force)",
+    "artist": "U.S. Space Force photo by DeAnna Murano",
+    "date": "Taken on 8 January 2024",
+    "desc": "A United Launch Alliance Vulcan VC2S rocket launches on its first certification mission (Cert-1) from Space Launch Complex 41 at Cape Canaveral Space Force Station, Florida, Jan. 8, 2024.",
+    "mime": "image/jpeg",
+    "bytes": 104673,
+    "magic": "ffd8ff"
+  },
+  {
+    "file": "starship-catch.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Starship_Booster_Landing_on_Mechzilla_(54064036815).jpg",
+    "license": "CC BY 2.0",
+    "artist": "Steve Jurvetson",
+    "date": "Taken on 13 October 2024",
+    "desc": "The Super Heavy booster is caught by the chopstick arms of the launch tower at Starbase, Texas, during Starship flight test 5.",
+    "mime": "image/jpeg",
+    "bytes": 222461,
+    "magic": "ffd8ff"
+  },
+  {
+    "file": "kuiper-atlas-launch.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Kuiper_3_Launches_from_Cape_Canaveral_Space_Force_Station_(9339789).jpg",
+    "license": "Public domain (U.S. Space Force)",
+    "artist": "U.S. Space Force photo by Gwendolyn Kurzen",
+    "date": "Taken on 25 September 2025",
+    "desc": "A United Launch Alliance Atlas V rocket carrying the Kuiper 3 mission launches from Space Launch Complex 41 at Cape Canaveral Space Force Station, Florida, on Sept. 25, 2025. Project Kuiper (now Amazon Leo) is Amazon's low Earth orbit satellite broadband network.",
+    "mime": "image/jpeg",
+    "bytes": 159716,
+    "magic": "ffd8ff"
+  },
+  {
+    "file": "mission-control-artemis2.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Jsc2026e018919_(April_1,_2026)_-_NASA_flight_directors_Rick_Henfling_(right)_and_Judd_Frieling_(left)_sit_on_console_in_Mission_Control%27s_White_Flight_Control_room_during_NASA%27s_Artemis_II_mission_launch_on_Wednesday,.jpg",
+    "license": "Public domain (NASA)",
+    "artist": "NASA Johnson Space Center / Robert Markowitz",
+    "date": "Taken on 1 April 2026",
+    "desc": "NASA flight directors Rick Henfling and Judd Frieling on console in Mission Control's White Flight Control Room during the Artemis II mission launch, April 1, 2026.",
+    "mime": "image/jpeg",
+    "bytes": 171771,
+    "magic": "ffd8ff"
+  }
+]

@@ -1,0 +1,493 @@
+---
+title: ULA's Perfect Record Was 20 Years Old. It Ended 10 Minutes After Liftoff.
+date: 2026-11-15
+categories: space-tech, launch
+layout: null
+permalink: /2026/11/15/ula-perfect-record-vulcan-failure/
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ULA's Perfect Record Was 20 Years Old. It Ended 10 Minutes After Liftoff. - Orbit Insights</title>
+  <style>
+    :root {
+      --dark-bg: #0f0f0f;
+      --card-bg: #1a1a2e;
+      --accent: #00f2f2;
+      --accent-light: #00e6e6;
+      --text: #e0e0e0;
+      --text-muted: #aaaaaa;
+      --border: #2a3f5f;
+      --code-bg: #0d0d1f;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: var(--dark-bg);
+      color: var(--text);
+      font-family: 'Segoe UI', sans-serif;
+      line-height: 1.8;
+    }
+
+    .stars {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .star {
+      position: absolute;
+      width: 2px;
+      height: 2px;
+      background: #fff;
+      border-radius: 50%;
+    }
+
+    .star.slow { animation: twinkle-slow 3s infinite alternate; }
+    .star.medium { animation: twinkle-medium 2s infinite alternate; }
+    .star.fast { animation: twinkle-fast 1.2s infinite alternate; }
+    .star.large { width: 3px; height: 3px; }
+
+    @keyframes twinkle-slow { 0% { opacity: 0.1; } 100% { opacity: 0.5; } }
+    @keyframes twinkle-medium { 0% { opacity: 0.15; } 100% { opacity: 0.4; } }
+    @keyframes twinkle-fast { 0% { opacity: 0.2; } 100% { opacity: 0.45; } }
+
+    .container {
+      position: relative;
+      z-index: 1;
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 2rem;
+    }
+
+    header {
+      margin-bottom: 2rem;
+      padding-bottom: 2rem;
+      border-bottom: 2px solid var(--border);
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      color: var(--accent);
+      margin-bottom: 0.5rem;
+      text-shadow: 0 0 10px rgba(0, 242, 242, 0.3);
+    }
+
+    .meta {
+      display: flex;
+      gap: 2rem;
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+
+    .meta span { display: flex; align-items: center; gap: 0.5rem; }
+
+    .content h2 {
+      font-size: 1.6rem;
+      color: var(--accent-light);
+      margin: 2.5rem 0 1rem;
+      line-height: 1.3;
+    }
+
+    .content p { margin-bottom: 1.2rem; }
+    .content a { color: var(--accent); text-decoration: none; }
+    .content a:hover { text-decoration: underline; }
+
+    .highlight-box {
+      background: linear-gradient(135deg, rgba(0, 242, 242, 0.08), rgba(26, 26, 46, 0.6));
+      border-left: 4px solid var(--accent);
+      padding: 1.5rem;
+      margin: 2rem 0;
+      border-radius: 8px;
+      font-size: 1.05rem;
+    }
+
+    .highlight-box strong { color: var(--accent); }
+
+    footer {
+      margin-top: 3rem;
+      padding-top: 2rem;
+      border-top: 1px solid var(--border);
+      text-align: center;
+      color: var(--text-muted);
+    }
+
+    .back-link {
+      display: inline-block;
+      color: var(--accent);
+      text-decoration: none;
+      margin-bottom: 2rem;
+      transition: all 0.2s ease;
+    }
+
+    .back-link:hover { margin-right: -5px; color: var(--accent-light); }
+
+    strong { color: var(--accent-light); }
+
+    @media (max-width: 768px) {
+      .container { padding: 1rem; }
+      header h1 { font-size: 1.8rem; }
+      .meta { flex-direction: column; gap: 0.5rem; }
+    }
+
+    /* --- article media, collapsible depth, and poll --- */
+    figure { margin: 2.2rem 0; }
+    figure img { width: 100%; height: auto; display: block; border-radius: 10px;
+                 border: 1px solid var(--border); }
+    figcaption { font-size: 0.82rem; color: var(--text-muted); margin-top: 0.6rem;
+                 line-height: 1.5; }
+    figcaption a { color: var(--accent); text-decoration: none; }
+    .flight-card { background: var(--card-bg); border: 1px solid var(--border);
+                   border-radius: 10px; padding: 1.2rem 1.4rem; margin: 1.8rem 0; }
+    .flight-card ul { margin: 0; padding-left: 1.1rem; }
+    .flight-card li { margin-bottom: 0.55rem; }
+    details { background: var(--card-bg); border: 1px solid var(--border);
+              border-radius: 10px; padding: 0.9rem 1.2rem; margin: 1.1rem 0; }
+    details summary { cursor: pointer; font-weight: 600; color: var(--accent);
+                      list-style: none; }
+    details summary::-webkit-details-marker { display: none; }
+    details summary:before { content: "\25B8 "; }
+    details[open] summary:before { content: "\25BE "; }
+    details p { margin-top: 0.9rem; }
+    .poll { background: var(--card-bg); border: 1px solid var(--accent);
+            border-radius: 12px; padding: 1.4rem 1.5rem; margin: 2.4rem 0; }
+    .poll h3 { margin: 0 0 0.4rem; color: var(--accent); font-size: 1.15rem; }
+    .poll-sub { font-size: 0.9rem; color: var(--text-muted); margin: 0 0 1.1rem; }
+    .poll-btn { display: block; width: 100%; text-align: left; margin-bottom: 0.55rem;
+                padding: 0.7rem 1rem; background: #0d0d1f; color: var(--text);
+                border: 1px solid var(--border); border-radius: 8px;
+                font-size: 0.95rem; cursor: pointer; font-family: inherit;
+                transition: border-color 0.15s, background 0.15s; }
+    .poll-btn:hover { border-color: var(--accent); }
+    .poll-btn:disabled { cursor: default; opacity: 0.75; }
+    .poll-row { margin-bottom: 0.7rem; font-size: 0.92rem; }
+    .poll-bar { height: 9px; background: #0d0d1f; border-radius: 5px;
+                overflow: hidden; margin-top: 0.3rem; }
+    .poll-fill { height: 100%; background: var(--accent); width: 0; }
+    .poll-note { font-size: 0.82rem; color: var(--text-muted); margin: 0.9rem 0 0; }
+    .poll-mine { color: var(--accent); font-weight: 600; }
+  </style>
+</head>
+<body>
+  <div class="stars">
+    <div class="star slow" style="top: 10%; left: 5%;"></div>
+    <div class="star fast large" style="top: 15%; left: 25%; animation-delay: 0.5s;"></div>
+    <div class="star medium" style="top: 12%; left: 45%; animation-delay: 1s;"></div>
+    <div class="star slow" style="top: 18%; left: 70%; animation-delay: 1.5s;"></div>
+    <div class="star fast" style="top: 10%; left: 85%; animation-delay: 0.2s;"></div>
+
+    <div class="star medium" style="top: 35%; left: 15%; animation-delay: 2s;"></div>
+    <div class="star slow large" style="top: 40%; left: 35%; animation-delay: 2.5s;"></div>
+    <div class="star fast" style="top: 32%; left: 55%; animation-delay: 1.2s;"></div>
+    <div class="star medium" style="top: 45%; left: 75%; animation-delay: 0.8s;"></div>
+    <div class="star slow" style="top: 38%; left: 90%; animation-delay: 3s;"></div>
+
+    <div class="star fast" style="top: 62%; left: 10%; animation-delay: 1.8s;"></div>
+    <div class="star medium" style="top: 70%; left: 30%; animation-delay: 2.2s;"></div>
+    <div class="star slow large" style="top: 65%; left: 50%; animation-delay: 3.5s;"></div>
+    <div class="star fast" style="top: 75%; left: 68%; animation-delay: 0.6s;"></div>
+    <div class="star medium" style="top: 60%; left: 85%; animation-delay: 1.4s;"></div>
+
+    <div class="star slow" style="top: 88%; left: 20%; animation-delay: 2.8s;"></div>
+    <div class="star fast large" style="top: 90%; left: 75%; animation-delay: 0.9s;"></div>
+  </div>
+
+  <div class="container">
+    <a href="/" class="back-link">← Back to Orbit Insights</a>
+
+    <header>
+      <h1>ULA's Perfect Record Was 20 Years Old. It Ended 10 Minutes After Liftoff.</h1>
+      <div class="meta">
+        <span>📅 November 15, 2026</span>
+        <span>📂 The Culture of Failure</span>
+      </div>
+    </header>
+
+    <div class="content">
+      <p style="font-size: 1.1rem; font-style: italic; color: var(--text-muted); margin-bottom: 2rem;">
+        Twenty hours after SpaceX caught a rocket stage in mid-air with a pair of steel arms, ULA dropped
+        forty satellites into the Atlantic. Both tell the same story about how this industry gets better.
+      </p>
+
+      <h2>The short version</h2>
+
+      <div class="flight-card">
+        <ul>
+          <li><strong>What happened:</strong> United Launch Alliance's <strong>Vulcan</strong> lifted off
+            from Cape Canaveral at <strong>12:40 p.m. EST on Sunday, November 15</strong> carrying
+            <strong>40 Amazon Leo</strong> broadband satellites. Ten minutes in, the rocket failed. The
+            satellites never reached orbit.</li>
+          <li><strong>The record:</strong> the <strong>first total mission failure</strong> in ULA's
+            20-year history. ULA is a 2006 merger of Boeing's and Lockheed Martin's rocket divisions.</li>
+          <li><strong>The stakes:</strong> the <strong>first of 38 Vulcan launches</strong> Amazon bought.
+            Amazon Leo has <strong>396 satellites</strong> up against a planned first-generation total of
+            <strong>3,292</strong>.</li>
+          <li><strong>The rocket:</strong> only Vulcan's <strong>fifth flight</strong>, and the first in
+            <strong>nine months</strong> after nozzle problems on its strap-on solid boosters.</li>
+          <li><strong>What's known:</strong> the first stage burned long, the stack started to spin, and
+            the Centaur upper stage could not recover the trajectory. ULA has no specific data on the
+            cause.</li>
+        </ul>
+      </div>
+
+      <p>Forty satellites. One rocket. Ten minutes. Bad headline &mdash; but not the interesting part.</p>
+
+      <h2>The part that got me</h2>
+
+
+      <p>On Saturday afternoon, SpaceX's Ship &mdash; the upper stage of Starship &mdash; came home. It
+        had spent more than 21 hours in orbit and circled the planet 14 times. It dropped through the
+        atmosphere over the Pacific, crossed Mexico and the American southwest at supersonic speed, and
+        stopped &mdash; because the arms of the launch tower in South Texas reached out and caught it
+        at <strong>3:20 p.m. local time</strong>. Nobody had ever recovered a Starship upper stage
+        before.</p>
+
+      <p>That flight <em>deliberately threw away</em> its Super Heavy booster, calling off the catch and
+        splashing it into the Gulf six and a half minutes after launch. So one company dumped a booster in
+        the ocean because it didn't trust the landing, and caught the thing everyone assumed was harder.
+        Twenty hours later, the other company lost everything.</p>
+
+      <figure>
+        <img src="/assets/images/2026-11-15/vulcan-launch.jpg"
+             alt="A United Launch Alliance Vulcan rocket lifting off from Space Launch Complex 41 at Cape Canaveral Space Force Station under a clear sky.">
+        <figcaption>A Vulcan lifts off from Space Launch Complex 41. This is Vulcan's January 2024
+          certification flight; no photo of Sunday's launch is free to use. <em>Credit: U.S. Space Force
+          photo by DeAnna Murano (public domain)</em></figcaption>
+      </figure>
+
+      <div class="highlight-box">
+        <p>ULA's whole pitch is that it does not learn this way. It qualifies hardware for years so
+          nothing goes wrong in the air. Sunday is what happens when the thing that breaks is the thing
+          nobody managed to test &mdash; a lesson every garage, makerspace and Discord server full of
+          people shipping broken code already knows.</p>
+      </div>
+
+      <h2>&ldquo;Mission success&rdquo; was a promise, not a measurement</h2>
+
+      <p>ULA spent twenty years as the most reliable name in American launch. Atlas and Delta, one
+        unbroken run, the vendor you hire when the payload costs more than the rocket. Reliability
+        <em>was</em> the product.</p>
+
+      <p>The record deserves a closer look. Vulcan had flown four times before Sunday, and two of those
+        flights had <strong>nozzle problems on the strap-on solid boosters</strong>. Both times the rocket
+        compensated and reached orbit anyway. The Space Force put national-security Vulcan launches on
+        hold while it investigated, and moved <strong>six sensitive missions</strong> to SpaceX.</p>
+
+      <p>So the streak was never two decades of nothing going wrong. It was two decades of things going
+        wrong and not being fatal. Only one of those is a fact.</p>
+
+      <h2>The culture that reads the telemetry</h2>
+
+      <p>There are two ways to get good at something dangerous. One is to protect a record: test
+        everything twice, and treat any loss as a verdict on the whole enterprise. The other is to go
+        hunting for failure somewhere cheap and treat what comes back as information, not shame.</p>
+
+      <p>That second instinct has a culture, and it didn't start in aerospace. It started in garages,
+        hackerspaces and half-finished open-source projects, where breaking a thing is how you learn what
+        it's made of. It's in space now too. The Libre Space Foundation runs a ground-station network
+        maintained by volunteers in <strong>48 countries</strong>, and describes itself like this: pull
+        requests from strangers ship to orbit.</p>
+
+      <figure>
+        <img src="/assets/images/2026-11-15/mission-control-artemis2.jpg"
+             alt="NASA flight directors seated at consoles in Mission Control's White Flight Control Room during a launch.">
+        <figcaption>NASA flight directors on console during the Artemis II launch, April 2026. What a team
+          does after something goes wrong is decided long before liftoff. <em>Credit: NASA / Robert
+          Markowitz (public domain)</em></figcaption>
+      </figure>
+
+      <p>SpaceX is that instinct with a bigger budget and a broadcast. Their own photo of the Ship in orbit
+        shows <strong>&ldquo;don't panic&rdquo;</strong> painted on the hull &mdash; a Hitchhiker's Guide
+        joke, on the spacecraft, at the exact moment the company was deciding whether to bet the whole
+        vehicle on a tower catching it.</p>
+
+      <figure>
+        <img src="/assets/images/2026-11-15/starship-catch.jpg"
+             alt="The Super Heavy booster held between the chopstick arms of the launch tower at Starbase, Texas, after being caught in mid-air.">
+        <figcaption>The Super Heavy booster in the launch tower's chopstick arms at Starbase &mdash; the
+          first chopstick catch, in October 2024. <em>Credit: Steve Jurvetson, CC BY 2.0</em></figcaption>
+      </figure>
+
+      <h2>The honest caveat</h2>
+
+      <p>Nobody knows what broke yet. Multiple sources told Ars Technica the anomaly was in the
+        <em>booster</em> stage, which leaves the BE-4 engines or the plumbing that feeds them. That
+        matters beyond ULA: the BE-4 is a Blue Origin engine, and it also powers New
+        Glenn &mdash; the rocket that exploded on a Florida pad in May when a valve failed.</p>
+
+      <p>And I won't pretend the other side is clean. Starship has never flown a person, or been certified
+        for a national-security payload, a process measured in years. For a spy satellite, or a crew, slow
+        and careful may simply be the right answer. I think that argument is mostly correct.</p>
+
+      <p>But it only works if the careful culture is actually more careful. &ldquo;We qualify
+        everything&rdquo; and &ldquo;we understand everything&rdquo; were never the same sentence.</p>
+
+      <figure>
+        <img src="/assets/images/2026-11-15/kuiper-atlas-launch.jpg"
+             alt="A United Launch Alliance Atlas V rocket carrying Amazon's Project Kuiper satellites lifting off from Cape Canaveral Space Force Station.">
+        <figcaption>A ULA Atlas V carries Project Kuiper &mdash; now Amazon Leo &mdash; satellites to
+          orbit in 2025. ULA has flown eight Leo batches on the retiring Atlas 5. <em>Credit: U.S. Space
+          Force photo by Gwendolyn Kurzen (public domain)</em></figcaption>
+      </figure>
+
+      <h2>Why this matters to you</h2>
+
+      <p>Amazon has 37 more Vulcans booked and a constellation roughly 12% deployed. The Space Force has
+        about half its most sensitive launches pointed at a rocket now grounded indefinitely.</p>
+
+      <p>And the useful version of this lesson isn't about rockets. A record you've been protecting isn't
+        the same as a system you understand. The thing that has never failed you is often just the thing
+        you've never really tested.</p>
+
+      <details>
+        <summary>The ten minutes, as far as we can see them</summary>
+        <p>Vulcan left the pad at 12:40 p.m. EST after two scrubs &mdash; a failed gaseous nitrogen plant
+          on Friday and a network fault between the rocket and ground systems on Saturday &mdash; and then
+          a hold at T-20 seconds on Sunday for an unexplained technical issue. The six Northrop Grumman
+          strap-on solids burned out and fell away about a minute and forty seconds in, apparently
+          normally. Then the two methane-burning BE-4s kept firing past their planned shutdown, which was
+          supposed to come just shy of the five-minute mark: an overburn of at least 30 seconds, and
+          overburning is what a booster does when it is trying to compensate for underperformance. Stage
+          separation came later than planned. Mission animation driven by live telemetry showed the stack
+          start to spin moments after booster shutdown, and the Centaur's two RL10 engines then lit and
+          vectored as if trying to correct course. ULA's broadcast ended a few minutes later without
+          discussing any of it, and the company confirmed the failure in a statement about 50 minutes
+          after liftoff. It isn't known whether the countdown hold was related.</p>
+      </details>
+
+      <details>
+        <summary>Why Amazon can't just fly these satellites on something else</summary>
+        <p>Amazon spread its launch contracts around on purpose, and then the schedule fell apart anyway.
+          Of the <strong>38 Vulcan launches</strong> it booked, Sunday's was the first &mdash; the other
+          37 now sit behind ULA's failure investigation. ULA has already flown <strong>eight Leo batches
+          on the Atlas 5</strong>, which is being retired. Blue Origin's New Glenn has <strong>24 Leo
+          launches</strong> booked and is grounded by May's on-pad explosion, which investigators traced
+          to a faulty valve on one of its BE-4 engines. Arianespace's <strong>Ariane 6</strong> has 24
+          booked and has flown three. SpaceX's Falcon 9 &mdash; Amazon's own competitor in satellite
+          internet &mdash; has flown some of the rest, with about 10 missions left on the books. Amazon
+          has built its 1,000th satellite, so more than half the constellation is in storage waiting for a
+          ride. And there is a second thread: NASA recently picked a version of ULA's Centaur upper stage
+          for future Space Launch System flights to the Moon, so the agency has its own reason to want the
+          Centaur ruled out quickly.</p>
+      </details>
+
+      <details>
+        <summary>What the open-source space stack actually looks like</summary>
+        <p>The Libre Space Foundation is a non-profit registered in Greece since 2015 that publishes
+          everything it builds &mdash; ground stations, satellites, flight software. Its SatNOGS Network is
+          a set of operator-contributed ground stations in 48 countries, run by volunteers who track
+          spacecraft that other people launched. Since April 2025 the foundation has worked out of a
+          dedicated Athens headquarters with a cleanroom and a thermal vacuum chamber, where its next
+          flight hardware is integrated, alongside GitLab reviews and Sunday solder sessions. The line
+          about pull requests from strangers is theirs, and it is not a metaphor: bug reports from
+          amateurs have fixed production firmware. NASA's Space Apps Challenge is the same idea at
+          scale &mdash; a 48-hour global hackathon, free to enter, no space-industry background required,
+          which ran its <strong>15th year</strong> on the weekend of November 14-15 with teams in more than
+          500 locations.</p>
+      </details>
+
+
+      <div class="poll" style="margin: 2.5rem 0; padding: 1.25rem; border: 1px solid var(--border); border-radius: 12px; background: var(--card-bg);">
+        <p style="font-weight: 600; margin-bottom: 0.5rem;">Whose culture flies your payload?</p>
+        <p id="pollNote" style="font-size: 0.9rem; color: var(--text-muted); margin-bottom: 1rem;">
+          Heritage reliability is having its first real stress test in twenty years.</p>
+        <div id="pollOpts" style="display: flex; flex-direction: column; gap: 0.5rem;"></div>
+        <div id="pollResults" hidden style="margin-top: 1rem;"></div>
+      </div>
+
+      <h2>What I'd like to know</h2>
+
+      <p>One company spent the weekend proving failure is survivable. The other spent it proving failure
+        is expensive. Both tell the truth about how space works; only one is comfortable to read.</p>
+
+      <p>So here's my question. If the satellite on the pad were yours &mdash; your data, your money, your
+        name on the mission &mdash; which culture do you hand it to?</p>
+
+      <p>Reply and tell me. I read every one.</p>
+
+      <p style="margin-top: 2rem;">&mdash; Marcus</p>
+
+
+<script>
+(function () {
+  var NS = "orbitinsights-2026-11-15";
+  var BASE = "https://abacus.jasoncameron.dev";
+  var OPTS = [
+    ["heritage", "Heritage — qualify it for years and never find out the hard way"],
+    ["iterate", "Iterate — fly it, break it, patch it, and price the losses in"],
+    ["payload", "Depends on the payload — crews and spy sats careful, everything else fast"],
+    ["neither", "Neither — the launch business is a gamble either way"]
+  ];
+  var box = document.getElementById("pollOpts");
+  var res = document.getElementById("pollResults");
+  var note = document.getElementById("pollNote");
+  var voted = null;
+  try { voted = localStorage.getItem("oi_poll_" + NS); } catch (e) {}
+
+  function render(opts) {
+    var total = opts.reduce(function (a, o) { return a + o.n; }, 0) || 1;
+    var html = "";
+    opts.forEach(function (o) {
+      var pct = Math.round(100 * o.n / total);
+      html += '<div class="poll-row"><div>' + o.label +
+        ' — <strong>' + pct + '%</strong>' +
+        (voted === o.key ? ' <span class="poll-mine">(your pick)</span>' : '') +
+        '</div><div class="poll-bar"><div class="poll-fill" style="width:' + pct + '%"></div></div></div>';
+    });
+    html += '<div class="poll-note">' + total + ' vote' + (total === 1 ? '' : 's') + ' so far.</div>';
+    res.innerHTML = html;
+    res.hidden = false;
+  }
+
+  function load() {
+    Promise.all(OPTS.map(function (o) {
+      return fetch(BASE + "/get/" + NS + "/" + o[0])
+        .then(function (r) { return r.json(); })
+        .then(function (d) { return { key: o[0], label: o[1], n: (d.value || 0) }; })
+        .catch(function () { return { key: o[0], label: o[1], n: 0 }; });
+    })).then(render).catch(function () {
+      note.textContent = "Poll is unreachable right now — reply to this email with your pick and I'll count it.";
+    });
+  }
+
+  function vote(key) {
+    fetch(BASE + "/hit/" + NS + "/" + key).catch(function () {});
+    voted = key;
+    try { localStorage.setItem("oi_poll_" + NS, key); } catch (e) {}
+    box.innerHTML = "";
+    load();
+  }
+
+  OPTS.forEach(function (o) {
+    var b = document.createElement("button");
+    b.className = "poll-btn";
+    b.textContent = o[1];
+    b.onclick = function () { vote(o[0]); };
+    box.appendChild(b);
+  });
+
+  if (voted) { box.innerHTML = '<div class="poll-note">You already voted — here\'s where it stands.</div>'; }
+  load();
+})();
+</script>
+
+</div>
+
+    <footer>
+      <p style="margin-bottom: 1rem;"><strong>💡 Want to see the patterns before they become obvious?</strong> <a href="/subscribe" style="color: var(--accent);">Join our newsletter →</a> I track the edges where space technology becomes infrastructure, where the money actually goes, and which missions the headlines walk straight past. Every Friday, insights that mainstream tech news completely misses.</p>
+      <p style="margin-top: 1rem; font-size: 0.9rem; color: var(--text-muted);">&copy; 2026 Orbit Insights. Exploring the cosmos, one insight at a time.</p>
+    </footer>
+  </div>
+</body>
+</html>
