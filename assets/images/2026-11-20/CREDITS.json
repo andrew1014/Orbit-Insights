@@ -1,0 +1,46 @@
+[
+  {
+    "file": "dsn-dss43.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Deep_Space_Station_43_(canberra-dss-43-01-2).jpg",
+    "license": "Public domain (NASA)",
+    "artist": "NASA/JPL-Caltech",
+    "date": "2020-03-04",
+    "desc": "Deep Space Station 43 (DSS-43), the 70-metre (230-foot) dish at NASA's Deep Space Network Canberra complex in Australia - the antenna that sends commands to Voyager 1.",
+    "mime": "image/jpeg",
+    "bytes": 204849,
+    "magic": "ffd8ff"
+  },
+  {
+    "file": "golden-record-cover.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Sounds_of_Earth_Record_Cover_-_GPN-2000-001978.jpg",
+    "license": "Public domain (NASA/JPL)",
+    "artist": "NASA/JPL",
+    "date": "1977",
+    "desc": "The cover of the Golden Record carried by both Voyager spacecraft, etched with instructions for playing it and a diagram locating the Sun relative to 14 pulsars.",
+    "mime": "image/jpeg",
+    "bytes": 767819,
+    "magic": "ffd8ff"
+  },
+  {
+    "file": "lightday-infographic.jpg",
+    "page": "https://science.nasa.gov/resource/voyager-one-light-day-downloads/",
+    "license": "Public domain (NASA)",
+    "artist": "NASA/JPL-Caltech",
+    "date": "2026-11-18",
+    "desc": "Voyager 1 - One Light-Day infographic: one light-day is 16.094 billion miles, with distance, speed and travel-time comparisons, the flight paths of Voyager 1 and 2, and a timeline from the 1977 launch to its next star encounter in 40,272.",
+    "mime": "image/jpeg",
+    "bytes": 137353,
+    "magic": "ffd8ff"
+  },
+  {
+    "file": "voyager1-interstellar.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Artist_concept_of_Voyager_1_entering_interstellar_space_(PIA17462).jpg",
+    "license": "Public domain (NASA)",
+    "artist": "NASA/JPL-Caltech",
+    "date": "2013-09-12",
+    "desc": "Artist's concept of NASA's Voyager 1 spacecraft entering interstellar space.",
+    "mime": "image/jpeg",
+    "bytes": 145435,
+    "magic": "ffd8ff"
+  }
+]
