@@ -1,0 +1,57 @@
+[
+  {
+    "file": "bepicolombo-stack.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:BepiColombo_spacecraft_stack_ESA380846.jpg",
+    "license": "CC BY-SA 3.0 IGO",
+    "artist": "European Space Agency (ESA)",
+    "desc": "BepiColombo's two science orbiters, ESA's Mercury Planetary Orbiter and JAXA's Mercury Magnetospheric Orbiter, stacked on the Mercury Transfer Module during launch preparation.",
+    "mime": "image/jpeg",
+    "bytes": 658930,
+    "magic": "ffd8ff",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/BepiColombo_spacecraft_stack_ESA380846.jpg/1920px-BepiColombo_spacecraft_stack_ESA380846.jpg"
+  },
+  {
+    "file": "mercury-messenger-globe.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Mercury_Globe-MESSENGER_mosaic_centered_at_0degN-0degE.jpg",
+    "license": "Public domain (NASA)",
+    "artist": "NASA / Johns Hopkins University Applied Physics Laboratory / Carnegie Institution of Washington",
+    "desc": "A full-globe mosaic of Mercury built from thousands of images taken by NASA's MESSENGER spacecraft, the only probe to orbit the planet before BepiColombo.",
+    "mime": "image/jpeg",
+    "bytes": 932982,
+    "magic": "ffd8ff",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Mercury_Globe-MESSENGER_mosaic_centered_at_0degN-0degE.jpg/1920px-Mercury_Globe-MESSENGER_mosaic_centered_at_0degN-0degE.jpg"
+  },
+  {
+    "file": "mercury-in-color.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Mercury_in_color_-_Prockter07-edit1.jpg",
+    "license": "Public domain (NASA)",
+    "artist": "NASA / Johns Hopkins University Applied Physics Laboratory / Carnegie Institution of Washington",
+    "desc": "Mercury in enhanced colour: the false-colour view MESSENGER built to reveal differences in the planet's surface composition and mineralogy.",
+    "mime": "image/jpeg",
+    "bytes": 275977,
+    "magic": "ffd8ff",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Mercury_in_color_-_Prockter07-edit1.jpg/1920px-Mercury_in_color_-_Prockter07-edit1.jpg"
+  },
+  {
+    "file": "praxiteles-hollows.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Praxiteles_crater_hollows_EN0223615483M.jpg",
+    "license": "Public domain (NASA)",
+    "artist": "NASA / Johns Hopkins University Applied Physics Laboratory / Carnegie Institution of Washington",
+    "desc": "Bright, shallow 'hollows' on the floor of Praxiteles crater on Mercury, imaged by MESSENGER - a landform found nowhere else in the solar system.",
+    "mime": "image/jpeg",
+    "bytes": 564260,
+    "magic": "ffd8ff",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/3/39/Praxiteles_crater_hollows_EN0223615483M.jpg"
+  },
+  {
+    "file": "mariner-10.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Mariner_10.jpg",
+    "license": "Public domain (NASA)",
+    "artist": "NASA / JPL",
+    "desc": "NASA's Mariner 10, the first spacecraft ever to visit Mercury, made three flybys in 1974-75 and mapped about 45% of the planet.",
+    "mime": "image/jpeg",
+    "bytes": 290606,
+    "magic": "ffd8ff",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Mariner_10.jpg/1920px-Mariner_10.jpg"
+  }
+]
