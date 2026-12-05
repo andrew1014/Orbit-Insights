@@ -1,0 +1,46 @@
+[
+  {
+    "file": "falcon9-starlink-launch.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Falcon_9_Starlink_4-43_Launch_(8281483).jpg",
+    "license": "Public domain (U.S. Space Force)",
+    "artist": "U.S. Space Force photo by Joshua Conti",
+    "desc": "A Falcon 9 carrying 23 Starlink satellites launches from Space Launch Complex 40 at Cape Canaveral Space Force Station, Florida, on 10 March 2024 - the last year Florida hosted regular Starlink launches.",
+    "mime": "image/jpeg",
+    "bytes": 304256,
+    "magic": "ffd8ff",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Falcon_9_Starlink_4-43_Launch_%288281483%29.jpg/1920px-Falcon_9_Starlink_4-43_Launch_%288281483%29.jpg"
+  },
+  {
+    "file": "starlink-vandenberg.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Starlink_17-19_Launches_Aboard_Falcon_9_Rocket_from_Vandenberg_Space_Force_Base_(9499202).jpg",
+    "license": "Public domain (U.S. Space Force)",
+    "artist": "U.S. Space Force SLD30, photo by 2nd Lt. Andrew Taller",
+    "desc": "The Starlink 17-19 mission launches on a Falcon 9 from Space Launch Complex 4 East at Vandenberg Space Force Base, California, on 29 January 2026 - the sixth launch of 2026 from the West Coast range, and the region that now hosts every Starlink launch.",
+    "mime": "image/jpeg",
+    "bytes": 120065,
+    "magic": "ffd8ff",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Starlink_17-19_Launches_Aboard_Falcon_9_Rocket_from_Vandenberg_Space_Force_Base_%289499202%29.jpg/1920px-Starlink_17-19_Launches_Aboard_Falcon_9_Rocket_from_Vandenberg_Space_Force_Base_%289499202%29.jpg"
+  },
+  {
+    "file": "super-heavy-catch.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Starship_Booster_Return_on_Final_Approach_(54063904149).jpg",
+    "license": "CC BY 2.0",
+    "artist": "Steve Jurvetson",
+    "desc": "A Super Heavy booster at SpaceX's Starbase launch site in Texas during Starship flight test 5 (13 October 2024) - the booster half of the vehicle SpaceX says will carry the next Starlink generation.",
+    "mime": "image/jpeg",
+    "bytes": 691511,
+    "magic": "ffd8ff",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Starship_Booster_Return_on_Final_Approach_%2854063904149%29.jpg/1920px-Starship_Booster_Return_on_Final_Approach_%2854063904149%29.jpg"
+  },
+  {
+    "file": "starlink-train.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Starlink_over_M.B_Gonnet_04.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "BugWarp",
+    "desc": "A Starlink satellite train photographed from Gonnet, Buenos Aires, Argentina (stack of two frames) - the network as most people actually encounter it, from the ground.",
+    "mime": "image/jpeg",
+    "bytes": 387877,
+    "magic": "ffd8ff",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Starlink_over_M.B_Gonnet_04.jpg/1920px-Starlink_over_M.B_Gonnet_04.jpg"
+  }
+]

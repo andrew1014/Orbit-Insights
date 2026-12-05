@@ -1,0 +1,481 @@
+---
+title: The Biggest Constellation in Human History Just Stopped Growing
+date: 2026-12-04
+categories: space-tech, infrastructure
+layout: null
+permalink: /2026/12/04/the-month-starlink-stopped-launching/
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Biggest Constellation in Human History Just Stopped Growing - Orbit Insights</title>
+  <style>
+    :root {
+      --dark-bg: #0f0f0f;
+      --card-bg: #1a1a2e;
+      --accent: #00f2f2;
+      --accent-light: #00e6e6;
+      --text: #e0e0e0;
+      --text-muted: #aaaaaa;
+      --border: #2a3f5f;
+      --code-bg: #0d0d1f;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: var(--dark-bg);
+      color: var(--text);
+      font-family: 'Segoe UI', sans-serif;
+      line-height: 1.8;
+    }
+
+    .stars {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .star {
+      position: absolute;
+      width: 2px;
+      height: 2px;
+      background: #fff;
+      border-radius: 50%;
+    }
+
+    .star.slow { animation: twinkle-slow 3s infinite alternate; }
+    .star.medium { animation: twinkle-medium 2s infinite alternate; }
+    .star.fast { animation: twinkle-fast 1.2s infinite alternate; }
+    .star.large { width: 3px; height: 3px; }
+
+    @keyframes twinkle-slow { 0% { opacity: 0.1; } 100% { opacity: 0.5; } }
+    @keyframes twinkle-medium { 0% { opacity: 0.15; } 100% { opacity: 0.4; } }
+    @keyframes twinkle-fast { 0% { opacity: 0.2; } 100% { opacity: 0.45; } }
+
+    .container {
+      position: relative;
+      z-index: 1;
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 2rem;
+    }
+
+    header {
+      margin-bottom: 2rem;
+      padding-bottom: 2rem;
+      border-bottom: 2px solid var(--border);
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      color: var(--accent);
+      margin-bottom: 0.5rem;
+      text-shadow: 0 0 10px rgba(0, 242, 242, 0.3);
+    }
+
+    .meta {
+      display: flex;
+      gap: 2rem;
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+
+    .meta span { display: flex; align-items: center; gap: 0.5rem; }
+
+    .content h2 {
+      font-size: 1.6rem;
+      color: var(--accent-light);
+      margin: 2.5rem 0 1rem;
+      line-height: 1.3;
+    }
+
+    .content p { margin-bottom: 1.2rem; }
+    .content a { color: var(--accent); text-decoration: none; }
+    .content a:hover { text-decoration: underline; }
+
+    .highlight-box {
+      background: linear-gradient(135deg, rgba(0, 242, 242, 0.08), rgba(26, 26, 46, 0.6));
+      border-left: 4px solid var(--accent);
+      padding: 1.5rem;
+      margin: 2rem 0;
+      border-radius: 8px;
+      font-size: 1.05rem;
+    }
+
+    .highlight-box strong { color: var(--accent); }
+
+    footer {
+      margin-top: 3rem;
+      padding-top: 2rem;
+      border-top: 1px solid var(--border);
+      text-align: center;
+      color: var(--text-muted);
+    }
+
+    .back-link {
+      display: inline-block;
+      color: var(--accent);
+      text-decoration: none;
+      margin-bottom: 2rem;
+      transition: all 0.2s ease;
+    }
+
+    .back-link:hover { margin-right: -5px; color: var(--accent-light); }
+
+    strong { color: var(--accent-light); }
+
+    @media (max-width: 768px) {
+      .container { padding: 1rem; }
+      header h1 { font-size: 1.8rem; }
+      .meta { flex-direction: column; gap: 0.5rem; }
+    }
+
+    /* --- article media, collapsible depth, and poll --- */
+    figure { margin: 2.2rem 0; }
+    figure img { width: 100%; height: auto; display: block; border-radius: 10px;
+                 border: 1px solid var(--border); }
+    figcaption { font-size: 0.82rem; color: var(--text-muted); margin-top: 0.6rem;
+                 line-height: 1.5; }
+    figcaption a { color: var(--accent); text-decoration: none; }
+    .flight-card { background: var(--card-bg); border: 1px solid var(--border);
+                   border-radius: 10px; padding: 1.2rem 1.4rem; margin: 1.8rem 0; }
+    .flight-card ul { margin: 0; padding-left: 1.1rem; }
+    .flight-card li { margin-bottom: 0.55rem; }
+    details { background: var(--card-bg); border: 1px solid var(--border);
+              border-radius: 10px; padding: 0.9rem 1.2rem; margin: 1.1rem 0; }
+    details summary { cursor: pointer; font-weight: 600; color: var(--accent);
+                      list-style: none; }
+    details summary::-webkit-details-marker { display: none; }
+    details summary:before { content: "\25B8 "; }
+    details[open] summary:before { content: "\25BE "; }
+    details p { margin-top: 0.9rem; }
+    .poll { background: var(--card-bg); border: 1px solid var(--accent);
+            border-radius: 12px; padding: 1.4rem 1.5rem; margin: 2.4rem 0; }
+    .poll h3 { margin: 0 0 0.4rem; color: var(--accent); font-size: 1.15rem; }
+    .poll-sub { font-size: 0.9rem; color: var(--text-muted); margin: 0 0 1.1rem; }
+    .poll-btn { display: block; width: 100%; text-align: left; margin-bottom: 0.55rem;
+                padding: 0.7rem 1rem; background: #0d0d1f; color: var(--text);
+                border: 1px solid var(--border); border-radius: 8px;
+                font-size: 0.95rem; cursor: pointer; font-family: inherit;
+                transition: border-color 0.15s, background 0.15s; }
+    .poll-btn:hover { border-color: var(--accent); }
+    .poll-btn:disabled { cursor: default; opacity: 0.75; }
+    .poll-row { margin-bottom: 0.7rem; font-size: 0.92rem; }
+    .poll-bar { height: 9px; background: #0d0d1f; border-radius: 5px;
+                overflow: hidden; margin-top: 0.3rem; }
+    .poll-fill { height: 100%; background: var(--accent); width: 0; }
+    .poll-note { font-size: 0.82rem; color: var(--text-muted); margin: 0.9rem 0 0; }
+    .poll-mine { color: var(--accent); font-weight: 600; }
+  </style>
+</head>
+<body>
+  <div class="stars">
+    <div class="star slow" style="top: 10%; left: 5%;"></div>
+    <div class="star fast large" style="top: 15%; left: 25%; animation-delay: 0.5s;"></div>
+    <div class="star medium" style="top: 12%; left: 45%; animation-delay: 1s;"></div>
+    <div class="star slow" style="top: 18%; left: 70%; animation-delay: 1.5s;"></div>
+    <div class="star fast" style="top: 10%; left: 85%; animation-delay: 0.2s;"></div>
+
+    <div class="star medium" style="top: 35%; left: 15%; animation-delay: 2s;"></div>
+    <div class="star slow large" style="top: 40%; left: 35%; animation-delay: 2.5s;"></div>
+    <div class="star fast" style="top: 32%; left: 55%; animation-delay: 1.2s;"></div>
+    <div class="star medium" style="top: 45%; left: 75%; animation-delay: 0.8s;"></div>
+    <div class="star slow" style="top: 38%; left: 90%; animation-delay: 3s;"></div>
+
+    <div class="star fast" style="top: 62%; left: 10%; animation-delay: 1.8s;"></div>
+    <div class="star medium" style="top: 70%; left: 30%; animation-delay: 2.2s;"></div>
+    <div class="star slow large" style="top: 65%; left: 50%; animation-delay: 3.5s;"></div>
+    <div class="star fast" style="top: 75%; left: 68%; animation-delay: 0.6s;"></div>
+    <div class="star medium" style="top: 60%; left: 85%; animation-delay: 1.4s;"></div>
+
+    <div class="star slow" style="top: 88%; left: 20%; animation-delay: 2.8s;"></div>
+    <div class="star fast large" style="top: 90%; left: 75%; animation-delay: 0.9s;"></div>
+  </div>
+
+  <div class="container">
+    <a href="/" class="back-link">← Back to Orbit Insights</a>
+
+    <header>
+      <h1>The Biggest Constellation in Human History Just Stopped Growing</h1>
+      <div class="meta">
+        <span>📅 December 4, 2026</span>
+        <span>📂 Space Tech Realism</span>
+      </div>
+    </header>
+
+    <div class="content">
+      <p style="font-size: 1.1rem; font-style: italic; color: var(--text-muted); margin-bottom: 2rem;">
+        Nothing failed in November. That's the story. For the first time in four years, SpaceX didn't
+        launch a single Starlink satellite on a Falcon 9 &mdash; and the network nearly 14 million
+        people pay for is now waiting on a rocket that has flown fifteen times.
+      </p>
+
+      <h2>The short version</h2>
+
+      <div class="flight-card">
+        <ul>
+          <li><strong>The zero:</strong> no Falcon 9 flew a Starlink mission in November 2026 &mdash;
+            the first full month without one since <strong>November 2022</strong>.</li>
+          <li><strong>The rocket wasn't idle:</strong> Falcon 9 still flew <strong>six</strong>
+            national-security missions for the U.S. government and sent Northrop Grumman's Cygnus XL
+            cargo ship to the space station.</li>
+          <li><strong>The fleet:</strong> roughly <strong>11,200</strong> working Starlink satellites,
+            about <strong>65%</strong> of every operational spacecraft in orbit. More than 13,000 have
+            flown since 2018.</li>
+          <li><strong>Why:</strong> SpaceX is winding Falcon 9 Starlink launches down. It stopped
+            flying them from Florida in <strong>August</strong>; they now leave only from Vandenberg,
+            California.</li>
+          <li><strong>The replacement:</strong> Starship has carried <strong>52</strong> of the
+            next-generation V3 satellites. SpaceX says it takes <strong>&ldquo;a few hundred&rdquo;</strong>
+            before customers feel any difference &mdash; by mid-2027.</li>
+          <li><strong>The customers:</strong> <strong>13.6 million</strong> consumer subscribers in
+            174 markets, ~3,800 aircraft fitted, $5.2B of connectivity revenue last quarter.</li>
+        </ul>
+      </div>
+
+      <figure>
+        <img src="/assets/images/2026-12-04/falcon9-starlink-launch.jpg"
+             alt="A Falcon 9 rocket lifting off at dusk from Launch Complex 40 at Cape Canaveral with a Starlink stack aboard, its exhaust plume blazing across the pad.">
+        <figcaption>A Falcon 9 carrying 23 Starlink satellites leaves Cape Canaveral on March 10, 2024.
+          Florida's last Starlink launch happened in August 2026. <em>Credit: U.S. Space Force /
+          Joshua Conti (public domain)</em></figcaption>
+      </figure>
+
+      <h2>The month that mattered was the one where nothing happened</h2>
+
+      <p>Here's the number: <strong>zero</strong>. In November, SpaceX launched no Starlink satellites
+        on Falcon 9 for the first time since 2022 &mdash; the gap spaceflight watcher Scott Manley
+        flagged while it was unfolding.</p>
+
+      <p>Set that against the last three years and you can see the shape of it. In 2024, 89 of Falcon
+        9's 132 flights were Starlink. In 2025, 123 of 165. This year, so far, 85 of 125. The rocket
+        that became synonymous with one company's satellite internet is being pulled off the job
+        on purpose, and November is the month the trend finally printed as a flat nothing.</p>
+
+      <p>I like this kind of story because it's an absence. Nobody's going to put a month of silence
+        in a highlight reel. But the absence is the news: a system this large has started depending
+        on a replacement that isn't finished.</p>
+
+      <figure>
+        <img src="/assets/images/2026-12-04/starlink-vandenberg.jpg"
+             alt="A Falcon 9 with a Starlink payload climbing away from Space Launch Complex 4 East at Vandenberg Space Force Base in California, framed by the launch tower.">
+        <figcaption>Starlink 17-19 lifts off from SLC-4E at Vandenberg Space Force Base on January 29,
+          2026. Vandenberg is now the only place Starlink still launches from.
+          <em>Credit: U.S. Space Force / 2nd Lt. Andrew Taller (public domain)</em></figcaption>
+      </figure>
+
+      <h2>The replacement has flown fifteen times</h2>
+
+      <p>Starship is the plan. It's also, right now, a test program. The vehicle reached orbit for the
+        first time on its fourteenth flight, in September, and deployed operational V3 satellites.
+        Flight 15 in November caught the returning upper stage with the launch tower's arms &mdash; a
+        first &mdash; while the booster diverted to a splashdown in the Gulf.</p>
+
+      <p>Two flights, 52 satellites. The version of Starlink that SpaceX is selling needs about
+        <strong>100,000</strong> satellites, roughly <strong>60</strong> of them per Starship launch,
+        which works out to something like <strong>1,700</strong> flights just to assemble. SpaceX
+        founder Elon Musk has said he wants Starship flying weekly in the first half of 2027. For
+        scale: the company's single-year record for orbital launches is <strong>165</strong>, and every
+        one of those was a Falcon 9.</p>
+
+      <div class="highlight-box">
+        <p>&ldquo;I think we'll need a few hundred V3 satellites for people to really feel the
+          impact &mdash; right now, with very few satellites, you'll get an impact and then 10 minutes
+          later, it won't be there.&rdquo; &mdash; Gwynne Shotwell, SpaceX president and COO, on when
+          customers will notice the upgrade.</p>
+      </div>
+
+      <figure>
+        <img src="/assets/images/2026-12-04/super-heavy-catch.jpg"
+             alt="A stainless-steel Super Heavy booster at SpaceX's Starbase launch site in Texas, framed against a pale sky near the steel launch tower.">
+        <figcaption>Super Heavy at Starbase, Texas &mdash; the booster half of the rocket SpaceX says
+          will carry the next Starlink generation. <em>Credit: Steve Jurvetson (CC BY 2.0)</em></figcaption>
+      </figure>
+
+      <h2>Who's actually waiting</h2>
+
+      <p>Starlink has gone from spectacle to utility. It grew to 13.6 million consumer subscribers
+        last quarter, spread over 174 markets, with hundreds of thousands more in enterprise and
+        aviation, and it's contracted onto roughly 12,000 aircraft. Average revenue per user is $69 a
+        month. That's not a hobbyist network anymore &mdash; it's the connection for people who live
+        past the end of the fibre.</p>
+
+      <p>And satellites don't last. Starlink spacecraft are designed for roughly <strong>five
+        years</strong> of service; one 2026 analysis put the working lifespan at four to six, with
+        more than 1,300 already deorbited. So this isn't a fleet you finish building. It's a fleet you
+        keep paying for in launches, forever, or it slowly gets thinner and slower.</p>
+
+      <figure>
+        <img src="/assets/images/2026-12-04/starlink-train.jpg"
+             alt="A line of Starlink satellites strung across the night sky above a dark horizon, photographed from the ground.">
+        <figcaption>A Starlink train over Gonnet, Buenos Aires, Argentina &mdash; the network as most
+          people actually meet it, from the ground. <em>Credit: BugWarp (CC BY-SA 4.0)</em></figcaption>
+      </figure>
+
+      <h2>The quiet part</h2>
+
+      <p>SpaceX's centre of gravity has moved. The company that built its reputation on landing
+        rockets now reports connectivity as its revenue engine, and it has approval to pursue
+        Starmind &mdash; a proposed constellation of up to a million AI data-centre satellites.
+        Launching is becoming a means to an end it doesn't have to explain to subscribers.</p>
+
+      <p>None of this looks like a crisis. A deliberate handoff between rockets is exactly what a
+        maturing launch company should be doing. But a schedule is a statement about the future, not
+        a fact about the present. And there's no spare capacity waiting anywhere else: Blue Origin's
+        New Glenn is grounded until at least January after its launch-pad explosion in May, and
+        Amazon just agreed to buy 120 more New Glenn launches starting in 2029 for its own Leo
+        constellation.</p>
+
+      <div class="poll" style="margin: 2.5rem 0; padding: 1.25rem; border: 1px solid var(--border); border-radius: 12px; background: var(--card-bg);">
+        <p style="font-weight: 600; margin-bottom: 0.5rem;">The handoff: how worried are you?</p>
+        <p id="pollNote" style="font-size: 0.9rem; color: var(--text-muted); margin-bottom: 1rem;">
+          A constellation of 11,200 satellites is now waiting on a rocket that has flown 15 times.</p>
+        <div id="pollOpts" style="display: flex; flex-direction: column; gap: 0.5rem;"></div>
+        <div id="pollResults" hidden style="margin-top: 1rem;"></div>
+      </div>
+
+      <h2>What I'd like to know</h2>
+
+      <p>Infrastructure works the way a bridge works: you only think about it the day it closes. For
+        four years, Starlink was the thing SpaceX did every week and nobody wrote down. Now it's a
+        13.6-million-customer utility coasting on momentum while its successor learns to land.</p>
+
+      <p>My honest read is that nothing breaks, and that's the problem with noticing. What a stalled
+        build-out looks like isn't an outage &mdash; it's a speed test at 9 p.m. that's a little worse
+        than last year, in places that were embarrassing to serve anyway, for people with no
+        alternative to complain to.</p>
+
+      <p>So here's my question. Which do you trust more: a company's launch schedule, or a fleet
+        that's already up there? Reply and tell me. I read every one.</p>
+
+      <p style="margin-top: 2rem;">&mdash; Marcus</p>
+
+      <details>
+        <summary>Why Starship can't just take over tomorrow</summary>
+        <p>It isn't a question of capability; it's arithmetic. The Starlink V3 satellites are far
+          heavier and more capable than the ones Falcon 9 carries, and about 60 fit on a Starship
+          launch. Building the 100,000-satellite version of the constellation that Musk describes
+          takes on the order of 1,700 flights, and that's before you count the launches needed to
+          replace satellites as they age out. SpaceX is targeting more than 10,000 Starship launches a
+          year by 2030. Its all-time annual record is 165 orbital launches in a single year. The gap
+          between those two numbers is the whole story of the next five years.</p>
+      </details>
+
+      <details>
+        <summary>What actually happens to a Starlink satellite at the end of its life</summary>
+        <p>Starlink satellites operate below 600 km, low enough that atmospheric drag pulls them down
+          on its own within about five years if they fail. SpaceX designs them to burn up completely on
+          re-entry and deorbits retiring satellites under propulsion, aiming for re-entry over open
+          ocean. Independent analysis of orbital tracking data puts the operational lifespan at four
+          to six years, with a steep rise in deorbits from 2024 onward as the first big deployment
+          batches from 2019&ndash;20 reached end of life. More than 1,300 satellites have already come
+          down. That's the reason a launch gap matters: the fleet has an expiry date that keeps
+          running whether or not the replacement is ready.</p>
+      </details>
+
+      <details>
+        <summary>Eleven thousand satellites is also everyone else's problem</summary>
+        <p>At roughly 65% of all operational spacecraft, Starlink is now the reference case for
+          everything we argue about in orbit &mdash; collision avoidance, deorbit responsibility, and
+          the brightness that ruins telescope exposures. Astronomers have been fighting exactly this
+          for years, and the fight gets louder as the constellation grows. A pause in launches is,
+          briefly, a pause in that pressure. If SpaceX really does go to 100,000 satellites, the
+          astronomy debate stops being about mitigation and starts being about whether ground-based
+          observing survives at all.</p>
+      </details>
+
+      <details>
+        <summary>The rest of the industry is grounded too</summary>
+        <p>There's no spare rocket capacity to absorb the slack. Blue Origin's New Glenn has been out
+          of action since its launch complex was wrecked by an explosion in May, and the company says
+          it can't fly again before January. On December 3, Amazon announced it would buy 120 New
+          Glenn launches starting in 2029 to deploy its next-generation Leo satellites &mdash; a big
+          bet on a rocket that currently isn't flying. Two weeks earlier, ULA's Vulcan destroyed 40
+          Amazon Leo satellites ten minutes after liftoff, its first total mission failure in twenty
+          years. The megaconstellation era has arrived at exactly the moment the launch business can't
+          afford to be unreliable.</p>
+      </details>
+
+<script>
+(function () {
+  var NS = "orbitinsights-2026-12-04";
+  var BASE = "https://abacus.jasoncameron.dev";
+  var OPTS = [
+    ["plan", "Not worried — the fleet is healthy, this is a planned handoff"],
+    ["watch", "Watching closely — Starship has to fly weekly, soon, or service stalls"],
+    ["congestion", "The real worry is the other way: 11,200 satellites is already too many"],
+    ["ai", "The quiet worry: the money moved to AI data centres, not rockets"]
+  ];
+  var box = document.getElementById("pollOpts");
+  var res = document.getElementById("pollResults");
+  var note = document.getElementById("pollNote");
+  var voted = null;
+  try { voted = localStorage.getItem("oi_poll_" + NS); } catch (e) {}
+
+  function render(opts) {
+    var total = opts.reduce(function (a, o) { return a + o.n; }, 0) || 1;
+    var html = "";
+    opts.forEach(function (o) {
+      var pct = Math.round(100 * o.n / total);
+      html += '<div class="poll-row"><div>' + o.label +
+        ' — <strong>' + pct + '%</strong>' +
+        (voted === o.key ? ' <span class="poll-mine">(your pick)</span>' : '') +
+        '</div><div class="poll-bar"><div class="poll-fill" style="width:' + pct + '%"></div></div></div>';
+    });
+    html += '<div class="poll-note">' + total + ' vote' + (total === 1 ? '' : 's') + ' so far.</div>';
+    res.innerHTML = html;
+    res.hidden = false;
+  }
+
+  function load() {
+    Promise.all(OPTS.map(function (o) {
+      return fetch(BASE + "/get/" + NS + "/" + o[0])
+        .then(function (r) { return r.json(); })
+        .then(function (d) { return { key: o[0], label: o[1], n: (d.value || 0) }; })
+        .catch(function () { return { key: o[0], label: o[1], n: 0 }; });
+    })).then(render).catch(function () {
+      note.textContent = "Poll is unreachable right now — reply to this email with your pick and I'll count it.";
+    });
+  }
+
+  function vote(key) {
+    fetch(BASE + "/hit/" + NS + "/" + key).catch(function () {});
+    voted = key;
+    try { localStorage.setItem("oi_poll_" + NS, key); } catch (e) {}
+    box.innerHTML = "";
+    load();
+  }
+
+  OPTS.forEach(function (o) {
+    var b = document.createElement("button");
+    b.className = "poll-btn";
+    b.textContent = o[1];
+    b.onclick = function () { vote(o[0]); };
+    box.appendChild(b);
+  });
+
+  if (voted) { box.innerHTML = '<div class="poll-note">You already voted — here\'s where it stands.</div>'; }
+  load();
+})();
+</script>
+
+</div>
+
+    <footer>
+      <p style="margin-bottom: 1rem;"><strong>💡 Want to see the patterns before they become obvious?</strong> <a href="/subscribe" style="color: var(--accent);">Join our newsletter →</a> I track the edges where space technology becomes infrastructure, where the money actually goes, and which missions the headlines walk straight past. Every Friday, insights that mainstream tech news completely misses.</p>
+      <p style="margin-top: 1rem; font-size: 0.9rem; color: var(--text-muted);">&copy; 2026 Orbit Insights. Exploring the cosmos, one insight at a time.</p>
+    </footer>
+  </div>
+</body>
+</html>
