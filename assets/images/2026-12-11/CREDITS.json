@@ -1,0 +1,46 @@
+[
+  {
+    "file": "vulcan-amazon-leo-1-liftoff.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Vulcan_Launches_First_Amazon_Leo_Mission_from_Cape_Canaveral_(10116295).jpg",
+    "license": "Public domain (U.S. Space Force)",
+    "artist": "U.S. Space Force photo by Airman 1st Class Daryn Grace Hancock",
+    "desc": "A United Launch Alliance Vulcan rocket carrying the Amazon Leo 1 mission launches from Space Launch Complex 41 at Cape Canaveral Space Force Station, Florida, on Nov. 15, 2026 - the first Vulcan launch for Amazon, and the flight that failed minutes later, destroying 40 Leo satellites.",
+    "mime": "image/jpeg",
+    "bytes": 291230,
+    "magic": "ffd8ff",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Vulcan_Launches_First_Amazon_Leo_Mission_from_Cape_Canaveral_%2810116295%29.jpg/1920px-Vulcan_Launches_First_Amazon_Leo_Mission_from_Cape_Canaveral_%2810116295%29.jpg"
+  },
+  {
+    "file": "atlas-v-kuiper-3.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Kuiper_3_Launches_from_Cape_Canaveral_Space_Force_Station_(9339794).jpg",
+    "license": "Public domain (U.S. Space Force)",
+    "artist": "U.S. Space Force photo by Gwendolyn Kurzen",
+    "desc": "An Atlas V rocket carrying the Kuiper 3 mission launches from Space Launch Complex 41 at Cape Canaveral Space Force Station, Florida, on Sept. 25, 2025. The Atlas V flew the last of nine Amazon missions in July 2026.",
+    "mime": "image/jpeg",
+    "bytes": 292784,
+    "magic": "ffd8ff",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Kuiper_3_Launches_from_Cape_Canaveral_Space_Force_Station_%289339794%29.jpg/1920px-Kuiper_3_Launches_from_Cape_Canaveral_Space_Force_Station_%289339794%29.jpg"
+  },
+  {
+    "file": "new-glenn-lc36.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:New_Glenn_launch_signals_new_era_for_Space_Launch_Complex_36_(8832113).jpg",
+    "license": "Public domain (U.S. Space Force)",
+    "artist": "U.S. Space Force 45th Space Wing, photo by Senior Airman Samuel Becker",
+    "desc": "A New Glenn rocket launches from Space Launch Complex 36 at Cape Canaveral Space Force Station on Jan. 16, 2025 - the pad's first launch in 20 years, and the vehicle Amazon has booked for 120 more flights starting in 2029.",
+    "mime": "image/jpeg",
+    "bytes": 1064619,
+    "magic": "ffd8ff",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/New_Glenn_launch_signals_new_era_for_Space_Launch_Complex_36_%288832113%29.jpg/1920px-New_Glenn_launch_signals_new_era_for_Space_Launch_Complex_36_%288832113%29.jpg"
+  },
+  {
+    "file": "lc36-after-anomaly.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:LC-36_after_anomaly_(NHQ20260529_admin_0004).jpg",
+    "license": "Public domain (NASA)",
+    "artist": "NASA/John Kraus",
+    "desc": "Launch Complex 36 at Cape Canaveral seen from the air on May 29, 2026, the day after a New Glenn exploded during a hotfire test, scorching the pad and surrounding ground.",
+    "mime": "image/jpeg",
+    "bytes": 333414,
+    "magic": "ffd8ff",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/LC-36_after_anomaly_%28NHQ20260529_admin_0004%29.jpg/1920px-LC-36_after_anomaly_%28NHQ20260529_admin_0004%29.jpg"
+  }
+]

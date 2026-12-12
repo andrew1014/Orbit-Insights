@@ -1,0 +1,511 @@
+---
+title: Amazon Bought 70 Rides on a Rocket That Has Never Flown
+date: 2026-12-11
+categories: space-tech, infrastructure
+layout: null
+permalink: /2026/12/11/amazon-70-rides-unflown-rocket/
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Amazon Bought 70 Rides on a Rocket That Has Never Flown - Orbit Insights</title>
+  <style>
+    :root {
+      --dark-bg: #0f0f0f;
+      --card-bg: #1a1a2e;
+      --accent: #00f2f2;
+      --accent-light: #00e6e6;
+      --text: #e0e0e0;
+      --text-muted: #aaaaaa;
+      --border: #2a3f5f;
+      --code-bg: #0d0d1f;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: var(--dark-bg);
+      color: var(--text);
+      font-family: 'Segoe UI', sans-serif;
+      line-height: 1.8;
+    }
+
+    .stars {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .star {
+      position: absolute;
+      width: 2px;
+      height: 2px;
+      background: #fff;
+      border-radius: 50%;
+    }
+
+    .star.slow { animation: twinkle-slow 3s infinite alternate; }
+    .star.medium { animation: twinkle-medium 2s infinite alternate; }
+    .star.fast { animation: twinkle-fast 1.2s infinite alternate; }
+    .star.large { width: 3px; height: 3px; }
+
+    @keyframes twinkle-slow { 0% { opacity: 0.1; } 100% { opacity: 0.5; } }
+    @keyframes twinkle-medium { 0% { opacity: 0.15; } 100% { opacity: 0.4; } }
+    @keyframes twinkle-fast { 0% { opacity: 0.2; } 100% { opacity: 0.45; } }
+
+    .container {
+      position: relative;
+      z-index: 1;
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 2rem;
+    }
+
+    header {
+      margin-bottom: 2rem;
+      padding-bottom: 2rem;
+      border-bottom: 2px solid var(--border);
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      color: var(--accent);
+      margin-bottom: 0.5rem;
+      text-shadow: 0 0 10px rgba(0, 242, 242, 0.3);
+    }
+
+    .meta {
+      display: flex;
+      gap: 2rem;
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+
+    .meta span { display: flex; align-items: center; gap: 0.5rem; }
+
+    .content h2 {
+      font-size: 1.6rem;
+      color: var(--accent-light);
+      margin: 2.5rem 0 1rem;
+      line-height: 1.3;
+    }
+
+    .content p { margin-bottom: 1.2rem; }
+    .content a { color: var(--accent); text-decoration: none; }
+    .content a:hover { text-decoration: underline; }
+
+    .highlight-box {
+      background: linear-gradient(135deg, rgba(0, 242, 242, 0.08), rgba(26, 26, 46, 0.6));
+      border-left: 4px solid var(--accent);
+      padding: 1.5rem;
+      margin: 2rem 0;
+      border-radius: 8px;
+      font-size: 1.05rem;
+    }
+
+    .highlight-box strong { color: var(--accent); }
+
+    footer {
+      margin-top: 3rem;
+      padding-top: 2rem;
+      border-top: 1px solid var(--border);
+      text-align: center;
+      color: var(--text-muted);
+    }
+
+    .back-link {
+      display: inline-block;
+      color: var(--accent);
+      text-decoration: none;
+      margin-bottom: 2rem;
+      transition: all 0.2s ease;
+    }
+
+    .back-link:hover { margin-right: -5px; color: var(--accent-light); }
+
+    strong { color: var(--accent-light); }
+
+    @media (max-width: 768px) {
+      .container { padding: 1rem; }
+      header h1 { font-size: 1.8rem; }
+      .meta { flex-direction: column; gap: 0.5rem; }
+    }
+
+    /* --- article media, collapsible depth, and poll --- */
+    figure { margin: 2.2rem 0; }
+    figure img { width: 100%; height: auto; display: block; border-radius: 10px;
+                 border: 1px solid var(--border); }
+    figcaption { font-size: 0.82rem; color: var(--text-muted); margin-top: 0.6rem;
+                 line-height: 1.5; }
+    figcaption a { color: var(--accent); text-decoration: none; }
+    .flight-card { background: var(--card-bg); border: 1px solid var(--border);
+                   border-radius: 10px; padding: 1.2rem 1.4rem; margin: 1.8rem 0; }
+    .flight-card ul { margin: 0; padding-left: 1.1rem; }
+    .flight-card li { margin-bottom: 0.55rem; }
+    details { background: var(--card-bg); border: 1px solid var(--border);
+              border-radius: 10px; padding: 0.9rem 1.2rem; margin: 1.1rem 0; }
+    details summary { cursor: pointer; font-weight: 600; color: var(--accent);
+                      list-style: none; }
+    details summary::-webkit-details-marker { display: none; }
+    details summary:before { content: "\25B8 "; }
+    details[open] summary:before { content: "\25BE "; }
+    details p { margin-top: 0.9rem; }
+    .poll { background: var(--card-bg); border: 1px solid var(--accent);
+            border-radius: 12px; padding: 1.4rem 1.5rem; margin: 2.4rem 0; }
+    .poll h3 { margin: 0 0 0.4rem; color: var(--accent); font-size: 1.15rem; }
+    .poll-sub { font-size: 0.9rem; color: var(--text-muted); margin: 0 0 1.1rem; }
+    .poll-btn { display: block; width: 100%; text-align: left; margin-bottom: 0.55rem;
+                padding: 0.7rem 1rem; background: #0d0d1f; color: var(--text);
+                border: 1px solid var(--border); border-radius: 8px;
+                font-size: 0.95rem; cursor: pointer; font-family: inherit;
+                transition: border-color 0.15s, background 0.15s; }
+    .poll-btn:hover { border-color: var(--accent); }
+    .poll-btn:disabled { cursor: default; opacity: 0.75; }
+    .poll-row { margin-bottom: 0.7rem; font-size: 0.92rem; }
+    .poll-bar { height: 9px; background: #0d0d1f; border-radius: 5px;
+                overflow: hidden; margin-top: 0.3rem; }
+    .poll-fill { height: 100%; background: var(--accent); width: 0; }
+    .poll-note { font-size: 0.82rem; color: var(--text-muted); margin: 0.9rem 0 0; }
+    .poll-mine { color: var(--accent); font-weight: 600; }
+  </style>
+</head>
+<body>
+  <div class="stars">
+    <div class="star slow" style="top: 10%; left: 5%;"></div>
+    <div class="star fast large" style="top: 15%; left: 25%; animation-delay: 0.5s;"></div>
+    <div class="star medium" style="top: 12%; left: 45%; animation-delay: 1s;"></div>
+    <div class="star slow" style="top: 18%; left: 70%; animation-delay: 1.5s;"></div>
+    <div class="star fast" style="top: 10%; left: 85%; animation-delay: 0.2s;"></div>
+
+    <div class="star medium" style="top: 35%; left: 15%; animation-delay: 2s;"></div>
+    <div class="star slow large" style="top: 40%; left: 35%; animation-delay: 2.5s;"></div>
+    <div class="star fast" style="top: 32%; left: 55%; animation-delay: 1.2s;"></div>
+    <div class="star medium" style="top: 45%; left: 75%; animation-delay: 0.8s;"></div>
+    <div class="star slow" style="top: 38%; left: 90%; animation-delay: 3s;"></div>
+
+    <div class="star fast" style="top: 62%; left: 10%; animation-delay: 1.8s;"></div>
+    <div class="star medium" style="top: 70%; left: 30%; animation-delay: 2.2s;"></div>
+    <div class="star slow large" style="top: 65%; left: 50%; animation-delay: 3.5s;"></div>
+    <div class="star fast" style="top: 75%; left: 68%; animation-delay: 0.6s;"></div>
+    <div class="star medium" style="top: 60%; left: 85%; animation-delay: 1.4s;"></div>
+
+    <div class="star slow" style="top: 88%; left: 20%; animation-delay: 2.8s;"></div>
+    <div class="star fast large" style="top: 90%; left: 75%; animation-delay: 0.9s;"></div>
+  </div>
+
+  <div class="container">
+    <a href="/" class="back-link">← Back to Orbit Insights</a>
+
+    <header>
+      <h1>Amazon Bought 70 Rides on a Rocket That Has Never Flown</h1>
+      <div class="meta">
+        <span>📅 December 11, 2026</span>
+        <span>📂 Space Tech Realism</span>
+      </div>
+    </header>
+
+    <div class="content">
+      <p style="font-size: 1.1rem; font-style: italic; color: var(--text-muted); margin-bottom: 2rem;">
+        Amazon has 400-odd satellites in orbit and needs 3,232. Its two newest rockets are grounded.
+        This week it bought 28 rides on a third &mdash; a vehicle that has never left the pad.
+      </p>
+
+      <h2>The short version</h2>
+
+      <div class="flight-card">
+        <ul>
+          <li><strong>The deal:</strong> Amazon signed for <strong>28 launches</strong> on Relativity
+            Space's Terran R, announced Thursday &mdash; at least <strong>70</strong> will be made
+            available. Missions start in <strong>2028</strong>.</li>
+          <li><strong>The rocket:</strong> Terran R has <strong>never flown</strong>. Its debut has
+            slipped from 2026 to <strong>2027</strong>.</li>
+          <li><strong>The week:</strong> Amazon's second giant launch purchase in eight days. On Dec. 3
+            it booked <strong>120</strong> New Glenn launches starting 2029.</li>
+          <li><strong>The fleet:</strong> Amazon says it has built more than <strong>1,000</strong>
+            Leo satellites. More than <strong>400</strong> are in orbit. Service is meant to start
+            after 578.</li>
+          <li><strong>The problem:</strong> both new heavy-lifters Amazon already bought are out of
+            service. A Vulcan lost <strong>40</strong> Leo satellites on Nov. 15; New Glenn's pad was
+            wrecked in a May explosion.</li>
+          <li><strong>The clock:</strong> the FCC waived the 1,616-satellite milestone in June. The
+            final deadline &mdash; 3,232 satellites by <strong>July 30, 2029</strong> &mdash; stands,
+            and satellites launched after July 30, 2026 sit lower in the spectrum queue.</li>
+        </ul>
+      </div>
+
+      <figure>
+        <img src="/assets/images/2026-12-11/vulcan-amazon-leo-1-liftoff.jpg"
+             alt="A United Launch Alliance Vulcan rocket climbing through a blue sky with a long white exhaust plume, seen through scrub branches, with the ULA and Amazon logos on a building at right.">
+        <figcaption>A Vulcan leaves SLC-41 on Nov. 15, 2026 with the first batch of Amazon Leo
+          satellites. The flight failed minutes later and destroyed 40 of them.
+          <em>Credit: U.S. Space Force / Airman 1st Class Daryn Grace Hancock (public domain)</em></figcaption>
+      </figure>
+
+      <h2>Amazon's satellite problem stopped being about satellites</h2>
+
+      <p>The hard part of a megaconstellation used to be the spacecraft. Amazon is past that. It says
+        it has built more than 1,000 Leo satellites and has 400-odd in orbit. The bottleneck now is a
+        ride.</p>
+
+      <p>Amazon has spent years buying those. Its launch bill runs past <strong>200 flights</strong>
+        and more than $10 billion across United Launch Alliance, ArianeGroup, Blue Origin &mdash; and,
+        awkwardly, three Falcon 9s from SpaceX, the company it competes with. This year it added ten
+        more, because the alternative was not launching.</p>
+
+      <p>Then the horses bolted. Both new heavy-lift rockets Amazon bet its schedule on stopped flying
+        within six months of each other. Neither is back.</p>
+
+      <figure>
+        <img src="/assets/images/2026-12-11/atlas-v-kuiper-3.jpg"
+             alt="An Atlas V rocket lifting off from Cape Canaveral over a low tree line in bright daylight.">
+        <figcaption>An Atlas V launches Kuiper 3 from SLC-41 on Sept. 25, 2025. It flew its last
+          Amazon mission in July 2026, after nine flights.
+          <em>Credit: U.S. Space Force / Gwendolyn Kurzen (public domain)</em></figcaption>
+      </figure>
+
+      <h2>Both of Amazon's new rockets are grounded</h2>
+
+      <p>On Nov. 15, a Vulcan lifted off from Cape Canaveral carrying 40 Amazon Leo satellites &mdash;
+        the first of 38 Vulcan flights Amazon had bought. It never reached orbit. ULA's preliminary
+        review blamed the failure on <strong>inadequate fuel supply from the vehicle</strong> to the
+        BE-4 engines it shares with New Glenn &mdash; not the engines themselves. An FAA-led
+        investigation is still open, and Vulcan is parked.</p>
+
+      <p>New Glenn hasn't flown since April. On May 28, one exploded during pre-launch testing at
+        Launch Complex 36, wrecking the pad. Blue Origin says it's targeting a return in January. That
+        is the rocket Amazon just committed to for <strong>120</strong> more launches.</p>
+
+      <figure>
+        <img src="/assets/images/2026-12-11/new-glenn-lc36.jpg"
+             alt="A New Glenn rocket rising on a bright column of flame against a black night sky, with clouds of exhaust lit up around the base.">
+        <figcaption>New Glenn lifts off from Launch Complex 36 on Jan. 16, 2025 &mdash; the pad's first
+          launch in 20 years. It hasn't launched since April 2026.
+          <em>Credit: U.S. Space Force / Senior Airman Samuel Becker (public domain)</em></figcaption>
+      </figure>
+
+      <figure>
+        <img src="/assets/images/2026-12-11/lc36-after-anomaly.jpg"
+             alt="An aerial view of Launch Complex 36 with its steel tower and water tower standing over a widened area of scorched, blackened ground.">
+        <figcaption>Launch Complex 36 on May 29, 2026, the day after a New Glenn exploded during a
+          hotfire test and burned the pad.
+          <em>Credit: NASA / John Kraus (public domain)</em></figcaption>
+      </figure>
+
+      <h2>The rocket Amazon just bought had to give up the thing that made it famous</h2>
+
+      <p>Relativity Space sold the world a genuinely wild idea: a rocket almost entirely 3D-printed,
+        built in a warehouse by robots, in weeks instead of years. Terran 1 flew once, in March 2023.
+        It reached space and fell short of orbit. Then the company retired it to focus on the bigger,
+        reusable Terran R.</p>
+
+      <p>What happened next is the part worth sitting with. Relativity came close to collapse. Eric
+        Schmidt &mdash; the former Google chief who had put hundreds of millions into the company
+        &mdash; took control in 2025 and dropped the plan to 3D-print most of Terran R. The printing
+        was the brand. It was also the thing standing between the company and the boring manufacturing
+        you need before anyone trusts you with their fleet.</p>
+
+      <p>That bet is now an Amazon contract: 28 missions, on a rocket whose first launch is still a
+        year away.</p>
+
+      <div class="highlight-box">
+        <p>&ldquo;We impose upon Amazon Leo meaningful conditions that incent the company to continue
+          deploying satellites at a rapid clip by temporarily demoting the spectral priority of
+          satellites launched after the relevant July 2026 milestone deadline.&rdquo;
+          &mdash; FCC Space Bureau, order DA 26-553, June 5, 2026</p>
+      </div>
+
+      <h2>The regulator already moved the deadline &mdash; and charged for it</h2>
+
+      <p>Amazon asked for relief first. On Jan. 30, 2026 it filed for a 24-month extension, disclosing
+        that it had launched <strong>180 satellites</strong> and expected roughly <strong>700</strong>
+        by the deadline. The licence called for 1,616.</p>
+
+      <p>On June 5, the FCC's Space Bureau granted a conditioned waiver instead. The interim milestone
+        stopped being a prerequisite, and the July 30, 2029 deadline for all 3,232 satellites survived
+        intact. The price is queue position: as of July 30, 2026, any authorized satellite Amazon hasn't
+        launched and operated <strong>loses its spectrum priority for 20 months</strong> &mdash; until
+        March 30, 2028, or until half the constellation is up, whichever comes first. That window
+        shrinks to 15 months if Amazon certifies it has built half the satellites and
+        <strong>secured sufficient launches</strong> to deploy them.</p>
+
+      <p>Read that condition again. The regulator's tool for making Amazon move faster is a document
+        that asks whether the launches exist. Amazon's answer this month was two enormous launch
+        contracts &mdash; one on a rocket that has never flown.</p>
+
+      <div class="poll" style="margin: 2.5rem 0; padding: 1.25rem; border: 1px solid var(--border); border-radius: 12px; background: var(--card-bg);">
+        <p style="font-weight: 600; margin-bottom: 0.5rem;">Amazon's fix for a launch shortage is more contracts. Your read?</p>
+        <p id="pollNote" style="font-size: 0.9rem; color: var(--text-muted); margin-bottom: 1rem;">
+          Seventy rides on a vehicle that has never left the ground, on a clock that started in July.</p>
+        <div id="pollOpts" style="display: flex; flex-direction: column; gap: 0.5rem;"></div>
+        <div id="pollResults" hidden style="margin-top: 1rem;"></div>
+      </div>
+
+      <h2>What I'd like to know</h2>
+
+      <p>Every version of this story ends in the same place. Money isn't the constraint; satellites
+        aren't the constraint. The constraint is the number of rockets that can actually leave the
+        ground and work &mdash; and you can't buy that in advance.</p>
+
+      <p>I don't think Amazon is being reckless. Buying capacity early is what a company with a 2029
+        deadline should do, and spreading it across four providers is risk management. But a contract is
+        a promise about the future. An orbit is a fact about the present. Amazon has 400 facts and 200
+        promises, and its two most important promises are sitting on the ground.</p>
+
+      <p>So here's my question. Which would you rather own: a contract for 70 launches on a rocket
+        nobody has flown, or a rocket that has already flown 70 times? Reply and tell me. I read every
+        one.</p>
+
+      <p style="margin-top: 2rem;">&mdash; Marcus</p>
+
+      <details>
+        <summary>What "temporarily demoting priority" actually costs a satellite operator</summary>
+        <p>Spectrum priority is the order in which operators get protected. In the FCC's processing
+          rounds, earlier filers hold priority over later ones, which matters for interference
+          coordination and for how quickly a system can be brought into service. Amazon Leo's first
+          generation holds priority from the 2020 Ka-/Ku-band processing round and, since February
+          2026, from the 2021 V-band round. The June order says that as of July 30, 2026, any
+          authorized Gen1 satellite that isn't deployed and operating loses that priority for 20
+          months &mdash; until March 30, 2028 &mdash; or until half the constellation is launched and
+          operating, whichever comes first. The order also shortens that 20 months to 15 on
+          certification from Amazon that it has built 50% of the satellites and secured enough
+          launches to deploy them. The practical effect: the longer the fleet stays small, the further
+          back in the queue its unlaunched satellites sit. It's a nudge designed to cost money without
+          costing the licence.</p>
+      </details>
+
+      <details>
+        <summary>The waiver is bigger than it looks</summary>
+        <p>Under the Commission's standard milestone rules, missing the interim milestone doesn't just
+          earn a letter. The licence is cut down to the number of satellites in orbit and operating on
+          the date of the missed milestone, and the operator defaults on the surety bond it posted with
+          the U.S. Treasury. Amazon's licence would have been capped at whatever it had flying on July
+          30, 2026 &mdash; a fraction of the 1,616 the milestone required. The Bureau waived that
+          automatic-termination provision along with the milestone itself, reasoning that the delays
+          came from launch availability, which the milestone rules weren't written to police: they
+          exist to stop spectrum hoarding, not to punish a company whose rockets won't fly. Amazon
+          still has to meet 3,232 satellites by July 30, 2029. If it misses that one, the same cap
+          applies.</p>
+      </details>
+
+      <details>
+        <summary>Why Relativity needed a stranger to save it</summary>
+        <p>Relativity raised money on the strength of a manufacturing idea, not a rocket. The
+          pitch was that a single giant metal printer could cut a rocket's part count and its build
+          time by an order of magnitude, and that a factory could iterate like software. Terran 1 was
+          the proof of concept: mostly printed, and cheaper to build than anything comparable. It also
+          had to make commercial sense. When it flew in March 2023 it reached space but not orbit, and
+          the company retired it rather than spend years turning a demonstrator into a product. Terran
+          R was always the real business, and under Schmidt the company dropped the distinctive part of
+          its manufacturing story to get a conventional heavy-lift rocket built in a conventional
+          amount of time. The $7 billion backlog says that worked commercially. The empty launch pad
+          says it hasn't been proven yet.</p>
+      </details>
+
+      <details>
+        <summary>What Amazon says about turning the network on</summary>
+        <p>Amazon says initial service will begin in the coming weeks, using the satellites already in
+          orbit. Deployment is planned in phases, with service expected to start once 578 satellites are
+          up. Beyond the first generation, Amazon has licensed a second-generation system designed to
+          grow past 7,000 larger satellites, plus a direct-to-device system meant to beam service
+          straight to phones. Every one of those plans depends on the same arithmetic: launch capacity
+          that currently doesn't exist, from rockets that are either grounded, retired, or unflown.
+          Terran R is the instalment Amazon is betting its schedule on, and it isn't due to fly Amazon
+          satellites for another two years.</p>
+      </details>
+
+      <details>
+        <summary>What Terran R actually is, hardware-wise</summary>
+        <p>Terran R stands 86.6 meters tall with a reusable first stage and an expendable second stage.
+          Relativity lists its capacity at 23,500 kg to low Earth orbit with the booster recovered, or
+          33,500 kg if it is thrown away; Amazon describes the initial configuration as more than 20
+          metric tons. The company says all of Terran R's primary structures are qualified, the engines
+          for the first flight have been acceptance-tested, the second stage has completed a hot-fire
+          test of more than 400 seconds simulating a full mission duty cycle, and final integration of
+          the first stage is nearly done ahead of shipment to NASA's Stennis Space Center in
+          Mississippi. Engines for the second flight are built and engines for the third are in
+          production. "Acceptance-tested" and "qualified" are not the same as "flown", which is the
+          outstanding item that matters to Amazon.</p>
+      </details>
+
+<script>
+(function () {
+  var NS = "orbitinsights-2026-12-11";
+  var BASE = "https://abacus.jasoncameron.dev";
+  var OPTS = [
+    ["capacity", "Right call — you buy capacity years early or you wait in line"],
+    ["vapor", "Contracts aren't rockets — 70 rides on an unflown vehicle is a promise, not a plan"],
+    ["regulator", "The FCC should have held the line; a waiver just moves the problem to 2029"],
+    ["normal", "This is how the industry works now — everyone sells launches before they fly"]
+  ];
+  var box = document.getElementById("pollOpts");
+  var res = document.getElementById("pollResults");
+  var note = document.getElementById("pollNote");
+  var voted = null;
+  try { voted = localStorage.getItem("oi_poll_" + NS); } catch (e) {}
+
+  function render(opts) {
+    var total = opts.reduce(function (a, o) { return a + o.n; }, 0) || 1;
+    var html = "";
+    opts.forEach(function (o) {
+      var pct = Math.round(100 * o.n / total);
+      html += '<div class="poll-row"><div>' + o.label +
+        ' — <strong>' + pct + '%</strong>' +
+        (voted === o.key ? ' <span class="poll-mine">(your pick)</span>' : '') +
+        '</div><div class="poll-bar"><div class="poll-fill" style="width:' + pct + '%"></div></div></div>';
+    });
+    html += '<div class="poll-note">' + total + ' vote' + (total === 1 ? '' : 's') + ' so far.</div>';
+    res.innerHTML = html;
+    res.hidden = false;
+  }
+
+  function load() {
+    Promise.all(OPTS.map(function (o) {
+      return fetch(BASE + "/get/" + NS + "/" + o[0])
+        .then(function (r) { return r.json(); })
+        .then(function (d) { return { key: o[0], label: o[1], n: (d.value || 0) }; })
+        .catch(function () { return { key: o[0], label: o[1], n: 0 }; });
+    })).then(render).catch(function () {
+      note.textContent = "Poll is unreachable right now — reply to this email with your pick and I'll count it.";
+    });
+  }
+
+  function vote(key) {
+    fetch(BASE + "/hit/" + NS + "/" + key).catch(function () {});
+    voted = key;
+    try { localStorage.setItem("oi_poll_" + NS, key); } catch (e) {}
+    box.innerHTML = "";
+    load();
+  }
+
+  OPTS.forEach(function (o) {
+    var b = document.createElement("button");
+    b.className = "poll-btn";
+    b.textContent = o[1];
+    b.onclick = function () { vote(o[0]); };
+    box.appendChild(b);
+  });
+
+  if (voted) { box.innerHTML = '<div class="poll-note">You already voted — here\'s where it stands.</div>'; }
+  load();
+})();
+</script>
+
+</div>
+
+    <footer>
+      <p style="margin-bottom: 1rem;"><strong>💡 Want to see the patterns before they become obvious?</strong> <a href="/subscribe" style="color: var(--accent);">Join our newsletter →</a> I track the edges where space technology becomes infrastructure, where the money actually goes, and which missions the headlines walk straight past. Every Friday, insights that mainstream tech news completely misses.</p>
+      <p style="margin-top: 1rem; font-size: 0.9rem; color: var(--text-muted);">&copy; 2026 Orbit Insights. Exploring the cosmos, one insight at a time.</p>
+    </footer>
+  </div>
+</body>
+</html>
