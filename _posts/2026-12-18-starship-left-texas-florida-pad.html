@@ -1,0 +1,516 @@
+---
+title: Starship Left Texas This Week. It Still Hasn't Learned to Come Home.
+date: 2026-12-18
+categories: space-tech, starship
+layout: null
+permalink: /2026/12/18/starship-left-texas-florida-pad/
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Starship Left Texas This Week. It Still Hasn't Learned to Come Home. - Orbit Insights</title>
+  <style>
+    :root {
+      --dark-bg: #0f0f0f;
+      --card-bg: #1a1a2e;
+      --accent: #00f2f2;
+      --accent-light: #00e6e6;
+      --text: #e0e0e0;
+      --text-muted: #aaaaaa;
+      --border: #2a3f5f;
+      --code-bg: #0d0d1f;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: var(--dark-bg);
+      color: var(--text);
+      font-family: 'Segoe UI', sans-serif;
+      line-height: 1.8;
+    }
+
+    .stars {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .star {
+      position: absolute;
+      width: 2px;
+      height: 2px;
+      background: #fff;
+      border-radius: 50%;
+    }
+
+    .star.slow { animation: twinkle-slow 3s infinite alternate; }
+    .star.medium { animation: twinkle-medium 2s infinite alternate; }
+    .star.fast { animation: twinkle-fast 1.2s infinite alternate; }
+    .star.large { width: 3px; height: 3px; }
+
+    @keyframes twinkle-slow { 0% { opacity: 0.1; } 100% { opacity: 0.5; } }
+    @keyframes twinkle-medium { 0% { opacity: 0.15; } 100% { opacity: 0.4; } }
+    @keyframes twinkle-fast { 0% { opacity: 0.2; } 100% { opacity: 0.45; } }
+
+    .container {
+      position: relative;
+      z-index: 1;
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 2rem;
+    }
+
+    header {
+      margin-bottom: 2rem;
+      padding-bottom: 2rem;
+      border-bottom: 2px solid var(--border);
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      color: var(--accent);
+      margin-bottom: 0.5rem;
+      text-shadow: 0 0 10px rgba(0, 242, 242, 0.3);
+    }
+
+    .meta {
+      display: flex;
+      gap: 2rem;
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+
+    .meta span { display: flex; align-items: center; gap: 0.5rem; }
+
+    .content h2 {
+      font-size: 1.6rem;
+      color: var(--accent-light);
+      margin: 2.5rem 0 1rem;
+      line-height: 1.3;
+    }
+
+    .content p { margin-bottom: 1.2rem; }
+    .content a { color: var(--accent); text-decoration: none; }
+    .content a:hover { text-decoration: underline; }
+
+    .highlight-box {
+      background: linear-gradient(135deg, rgba(0, 242, 242, 0.08), rgba(26, 26, 46, 0.6));
+      border-left: 4px solid var(--accent);
+      padding: 1.5rem;
+      margin: 2rem 0;
+      border-radius: 8px;
+      font-size: 1.05rem;
+    }
+
+    .highlight-box strong { color: var(--accent); }
+
+    footer {
+      margin-top: 3rem;
+      padding-top: 2rem;
+      border-top: 1px solid var(--border);
+      text-align: center;
+      color: var(--text-muted);
+    }
+
+    .back-link {
+      display: inline-block;
+      color: var(--accent);
+      text-decoration: none;
+      margin-bottom: 2rem;
+      transition: all 0.2s ease;
+    }
+
+    .back-link:hover { margin-right: -5px; color: var(--accent-light); }
+
+    strong { color: var(--accent-light); }
+
+    @media (max-width: 768px) {
+      .container { padding: 1rem; }
+      header h1 { font-size: 1.8rem; }
+      .meta { flex-direction: column; gap: 0.5rem; }
+    }
+
+    /* --- article media, collapsible depth, and poll --- */
+    figure { margin: 2.2rem 0; }
+    figure img { width: 100%; height: auto; display: block; border-radius: 10px;
+                 border: 1px solid var(--border); }
+    figcaption { font-size: 0.82rem; color: var(--text-muted); margin-top: 0.6rem;
+                 line-height: 1.5; }
+    figcaption a { color: var(--accent); text-decoration: none; }
+    .flight-card { background: var(--card-bg); border: 1px solid var(--border);
+                   border-radius: 10px; padding: 1.2rem 1.4rem; margin: 1.8rem 0; }
+    .flight-card ul { margin: 0; padding-left: 1.1rem; }
+    .flight-card li { margin-bottom: 0.55rem; }
+    details { background: var(--card-bg); border: 1px solid var(--border);
+              border-radius: 10px; padding: 0.9rem 1.2rem; margin: 1.1rem 0; }
+    details summary { cursor: pointer; font-weight: 600; color: var(--accent);
+                      list-style: none; }
+    details summary::-webkit-details-marker { display: none; }
+    details summary:before { content: "\25B8 "; }
+    details[open] summary:before { content: "\25BE "; }
+    details p { margin-top: 0.9rem; }
+    .poll { background: var(--card-bg); border: 1px solid var(--accent);
+            border-radius: 12px; padding: 1.4rem 1.5rem; margin: 2.4rem 0; }
+    .poll h3 { margin: 0 0 0.4rem; color: var(--accent); font-size: 1.15rem; }
+    .poll-sub { font-size: 0.9rem; color: var(--text-muted); margin: 0 0 1.1rem; }
+    .poll-btn { display: block; width: 100%; text-align: left; margin-bottom: 0.55rem;
+                padding: 0.7rem 1rem; background: #0d0d1f; color: var(--text);
+                border: 1px solid var(--border); border-radius: 8px;
+                font-size: 0.95rem; cursor: pointer; font-family: inherit;
+                transition: border-color 0.15s, background 0.15s; }
+    .poll-btn:hover { border-color: var(--accent); }
+    .poll-btn:disabled { cursor: default; opacity: 0.75; }
+    .poll-row { margin-bottom: 0.7rem; font-size: 0.92rem; }
+    .poll-bar { height: 9px; background: #0d0d1f; border-radius: 5px;
+                overflow: hidden; margin-top: 0.3rem; }
+    .poll-fill { height: 100%; background: var(--accent); width: 0; }
+    .poll-note { font-size: 0.82rem; color: var(--text-muted); margin: 0.9rem 0 0; }
+    .poll-mine { color: var(--accent); font-weight: 600; }
+  </style>
+</head>
+<body>
+  <div class="stars">
+    <div class="star slow" style="top: 10%; left: 5%;"></div>
+    <div class="star fast large" style="top: 15%; left: 25%; animation-delay: 0.5s;"></div>
+    <div class="star medium" style="top: 12%; left: 45%; animation-delay: 1s;"></div>
+    <div class="star slow" style="top: 18%; left: 70%; animation-delay: 1.5s;"></div>
+    <div class="star fast" style="top: 10%; left: 85%; animation-delay: 0.2s;"></div>
+
+    <div class="star medium" style="top: 35%; left: 15%; animation-delay: 2s;"></div>
+    <div class="star slow large" style="top: 40%; left: 35%; animation-delay: 2.5s;"></div>
+    <div class="star fast" style="top: 32%; left: 55%; animation-delay: 1.2s;"></div>
+    <div class="star medium" style="top: 45%; left: 75%; animation-delay: 0.8s;"></div>
+    <div class="star slow" style="top: 38%; left: 90%; animation-delay: 3s;"></div>
+
+    <div class="star fast" style="top: 62%; left: 10%; animation-delay: 1.8s;"></div>
+    <div class="star medium" style="top: 70%; left: 30%; animation-delay: 2.2s;"></div>
+    <div class="star slow large" style="top: 65%; left: 50%; animation-delay: 3.5s;"></div>
+    <div class="star fast" style="top: 75%; left: 68%; animation-delay: 0.6s;"></div>
+    <div class="star medium" style="top: 60%; left: 85%; animation-delay: 1.4s;"></div>
+
+    <div class="star slow" style="top: 88%; left: 20%; animation-delay: 2.8s;"></div>
+    <div class="star fast large" style="top: 90%; left: 75%; animation-delay: 0.9s;"></div>
+  </div>
+
+  <div class="container">
+    <a href="/" class="back-link">← Back to Orbit Insights</a>
+
+    <header>
+      <h1>Starship Left Texas This Week. It Still Hasn't Learned to Come Home.</h1>
+      <div class="meta">
+        <span>📅 December 18, 2026</span>
+        <span>📂 Space Tech Realism</span>
+      </div>
+    </header>
+
+    <div class="content">
+      <p style="font-size: 1.1rem; font-style: italic; color: var(--text-muted); margin-bottom: 2rem;">
+        Every Starship flight so far has left from one beach in South Texas. On Thursday, a booster
+        stood on a Florida pad for the first time &mdash; the concrete Apollo 4 lifted from in
+        1967. The rocket still hasn't proven it can come back.
+      </p>
+
+      <h2>The short version</h2>
+
+      <div class="flight-card">
+        <ul>
+          <li><strong>The move:</strong> Super Heavy <strong>Booster 24</strong> rolled out of
+            SpaceX's Gigabay at 12:35 a.m. EST Thursday and was mounted on the tower at
+            <strong>Launch Complex 39A</strong> by 10:30 a.m. &mdash; the first Starship booster
+            ever to reach a pad outside Texas.</li>
+          <li><strong>The trip:</strong> more than <strong>1,000 miles</strong> by barge from
+            Starbase, then a six-mile crawl down Kennedy Parkway past the Vehicle Assembly
+            Building.</li>
+          <li><strong>What's next:</strong> propellant loading on the pad, then back to the Gigabay
+            for its <strong>33 Raptor engines</strong> and a static fire. First Florida launch
+            targeted for <strong>late January</strong>.</li>
+          <li><strong>The gap:</strong> no booster from the current V3 version has ever been caught.
+            On Flight 15 in November, SpaceX caught the upper stage and lost the booster.</li>
+          <li><strong>The next test:</strong> Flight 16, no earlier than <strong>Dec. 20</strong>
+            from Texas &mdash; the first attempt at catching both stages on one flight.</li>
+          <li><strong>The scale being asked for:</strong> <strong>44</strong> Starship launches a
+            year are already cleared at 39A, <strong>76</strong> more are under review at a second
+            pad, and federal reviews cover up to <strong>120</strong> a year.</li>
+        </ul>
+      </div>
+
+      <figure>
+        <img src="/assets/images/2026-12-18/booster24-ksc-0004.jpg"
+             alt="A shiny stainless steel Super Heavy booster lying horizontally on a row of wheeled transporters in front of a large black hangar, with dozens of engine mounts visible on its aft end and workers in high-visibility vests standing alongside.">
+        <figcaption>Booster 24 outside the Gigabay at Kennedy Space Center on Dec. 12, 2026, after
+          1,000 miles by barge. The 33 engine bells are empty &mdash; it shipped without its
+          Raptors. <em>Credit: NASA/SpaceX</em></figcaption>
+      </figure>
+
+      <h2>The first Starship booster to leave home</h2>
+
+      <p>Super Heavy Booster 24 is 236 feet of stainless steel and about half a million pounds. It
+        came off the barge <em>You'll Thank Me Later</em> at Kennedy's turn basin without an engine
+        in it, sat in the Gigabay for four days, then went to the pad on Thursday morning with
+        employees walking alongside.</p>
+
+      <p>Starbase is not just a
+        launch site. It's a town that voted itself into existence in May 2025 &mdash; 212 to 6
+        &mdash; because a rocket company needed a municipality. People moved to a beach at the end
+        of a Texas highway to watch steel fly.</p>
+
+      <figure>
+        <img src="/assets/images/2026-12-18/starbase-tower-booster.jpg"
+             alt="A stainless steel Super Heavy booster standing upright beside the tall steel launch tower at Starbase, Texas, with tank farm cylinders at left and rippling water in the foreground.">
+        <figcaption>A Super Heavy beside the tower at Starbase in March 2023, where all 15 Starship
+          flights so far have launched from.
+          <em>Credit: Jenny Hautmann, CC BY-SA 4.0</em></figcaption>
+      </figure>
+
+      <p>This week the program's center of gravity moved 1,000 miles east, to a pad with a
+        sixty-year head start.</p>
+
+      <h2>The pad it moved to is the one Apollo used</h2>
+
+      <figure>
+        <img src="/assets/images/2026-12-18/apollo-4-lc39a-1967.jpg"
+             alt="A Saturn V rocket rising beside its orange umbilical tower into a dark blue sky, engines blazing, with steam flooding the pad.">
+        <figcaption>Apollo 4 leaves Launch Complex 39A on Nov. 9, 1967 &mdash; the first launch from
+          the pad Booster 24 now sits on. <em>Credit: NASA (public domain)</em></figcaption>
+      </figure>
+
+      <p>LC-39A opened with Apollo 4, sent Apollo 11 to the Moon, launched space shuttles, and has
+        been leased to SpaceX since 2014 for Falcon 9 and Falcon Heavy. Now it's been rebuilt for a
+        rocket that dwarfs everything that ever stood there.</p>
+
+      <p>Stacked, Starship is more than 400 feet tall. The Saturn V was 363 feet. NASA's Space
+        Launch System &mdash; the rocket that flew four astronauts around the Moon in April &mdash;
+        is 322. Starship's V3 Raptors make roughly 18 million pounds of thrust at liftoff, more than
+        twice either of them.</p>
+
+      <p>That's the upside. Here's what's still missing.</p>
+
+      <h2>Half the promise works. The half that doesn't is the important half.</h2>
+
+      <figure>
+        <img src="/assets/images/2026-12-18/starship-booster-catch-approach.jpg"
+             alt="A Super Heavy booster descending toward its launch tower at sunset with engines firing, the tower's chopstick arms open below it.">
+        <figcaption>A Super Heavy on final approach to the tower during Starship's fifth flight test
+          in October 2024 &mdash; the first booster catch.
+          <em>Credit: Steve Jurvetson, CC BY 2.0</em></figcaption>
+      </figure>
+
+      <p>Starship's plan only works if both halves come back. On Flight 15 last month, SpaceX caught
+        its upper stage as it returned from orbit &mdash; the first time any orbital-class upper
+        stage has done that. On the same flight, the booster aborted its return and exploded.</p>
+
+      <p>So the record stands like this: three Super Heavy catches, all on earlier versions,
+        starting in October 2024, and one upper stage. <strong>No V3 booster has ever returned to a
+        pad</strong>, and nobody has ever recovered both stages on a single flight.</p>
+
+      <p>Flight 16 is scheduled for Dec. 20 from Texas, with backup attempts on the 21st and 22nd.
+        Booster 23 finished a full-duration static fire on Dec. 12. If both catches land, that's the
+        first full recovery of an orbital rocket &mdash; the thing that makes "fly like an airliner"
+        more than a slogan.</p>
+
+      <p>Notice the shape of this: the pad in Florida is ready; the landing record is not.</p>
+
+      <div class="highlight-box">
+        <p>&ldquo;It's been a long road to get Starship to Florida, but it's finally game
+          time!!!&rdquo; &mdash; Kiko Dontchev, SpaceX vice president of launch, Dec. 7, 2026</p>
+      </div>
+
+      <h2>Florida gets the noise before it gets the payoff</h2>
+
+      <figure>
+        <img src="/assets/images/2026-12-18/booster24-ksc-0001.jpg"
+             alt="The Starship launch tower at Launch Complex 39A standing against a sunrise sky, with a tall crane beside it and its reflection in standing water in the foreground.">
+        <figcaption>The Starship tower at Launch Complex 39A, November 2026, under construction for
+          the Florida campaign. <em>Credit: NASA/SpaceX</em></figcaption>
+      </figure>
+
+      <p>The paperwork is further along than the rocket. The FAA has cleared up to 44 Starship
+        launches a year from 39A, and is still reviewing up to 76 from Space Launch Complex 37 next
+        door, where a second pad is being built &mdash; 120 a year in total from the Space Coast.</p>
+
+      <p>Not everyone on the coast is celebrating. United Launch Alliance told the FAA that
+        "just one Starship launch site is likely to disrupt other launch operations in the area,"
+        and Blue Origin asked for set operating hours. The FAA's 2025 draft analysis estimated
+        Starship launches and booster landings could delay flights into Orlando, Miami, Tampa and
+        Fort Lauderdale by 40 minutes to two hours on average.</p>
+
+      <p>Add the closer-in costs: sonic booms, beach closures, the Merritt Island National Wildlife
+        Refuge next door. The coast absorbs that now, for capacity that arrives later.</p>
+
+      <div class="poll" style="margin: 2.5rem 0; padding: 1.25rem; border: 1px solid var(--border); border-radius: 12px; background: var(--card-bg);">
+        <p style="font-weight: 600; margin-bottom: 0.5rem;">Starship is moving to Florida before a current-version booster has ever landed. Your read?</p>
+        <p id="pollNote" style="font-size: 0.9rem; color: var(--text-muted); margin-bottom: 1rem;">
+          A booster on the pad, a landing record with a hole in it, and a coast absorbing the
+          noise.</p>
+        <div id="pollOpts" style="display: flex; flex-direction: column; gap: 0.5rem;"></div>
+        <div id="pollResults" hidden style="margin-top: 1rem;"></div>
+      </div>
+
+      <h2>What I'd like to know</h2>
+
+      <p>Here's the honest version. SpaceX went public in June &mdash; the largest IPO ever, $75
+        billion raised at $135 a share, up 19% on day one. Public companies get asked what growth
+        looks like next quarter, and for SpaceX that answer runs through launch cadence: Starlink
+        satellites and the computing capacity it rents to AI companies. One pad in Texas can't
+        produce that. Florida's range, workforce and barge access can.</p>
+
+      <p>Read it as a capacity decision. But capacity is a promise about
+        the future, and a landing record is a fact about the present. SpaceX has shipped the promise
+        and is still working on the fact.</p>
+
+      <p>Which would you rather be in the room for: the first Starship launch from Florida in
+        January, or the first V3 booster to actually survive its return? Reply and tell me. I read
+        every one.</p>
+
+      <p style="margin-top: 2rem;">&mdash; Marcus</p>
+
+      <details>
+        <summary>What the pad campaign actually involves before anything launches</summary>
+        <p>Booster 24 shipped without engines, so the sequence runs in two halves. First, at the
+          pad: integrated vehicle and pad checkouts, then loading with liquid oxygen and liquid
+          methane specifically to exercise 39A's propellant systems. Then the booster goes back to
+          the Gigabay, where SpaceX's Florida team installs the 33 Raptor engines. It returns to
+          the pad for a static fire test. In January, the Starship upper stage for the first
+          Florida flight finishes testing at Starbase and ships to Kennedy &mdash; only one stage
+          can travel on the barge at a time. The two are then stacked at 39A for a full fueling
+          rehearsal ahead of launch. Every one of those steps is a place where a schedule slips, so
+          treat "late January" as an aspiration with a public cadence behind it, not a date.</p>
+      </details>
+
+      <details>
+        <summary>Where the catch record actually stands</summary>
+        <p>SpaceX catches Super Heavy with mechanical arms on the launch tower instead of landing
+          legs. The first catch came in October 2024, on a V2 booster. Since then, three boosters
+          have been caught, all of them earlier versions. Flight 14, in November 2026, saw the
+          Starship upper stage caught for the first time as it came back from orbit &mdash; a
+          genuinely new capability. The same flight's booster aborted its return to the launch
+          site, diverted over the Gulf of Mexico and exploded offshore. V3, the current design,
+          first flew in May 2026 and has not yet returned a booster to a pad. Recovering both
+          stages on one flight has never been done. That's the milestone Flight 16 is going
+          after.</p>
+      </details>
+
+      <details>
+        <summary>Why 39A and SLC-37, and what "120 launches a year" would mean</summary>
+        <p>Starship can't be launched at high rates from Starbase alone: it has one tower, one
+          access road, and the Gulf and the border on either side. Florida offers two sites. The
+          39A pad is complete and cleared for up to 44 launches a year. Space Launch Complex 37,
+          a few miles south at Cape Canaveral Space Force Station, is under construction for up to
+          76 more, with that review still open. Together those numbers are the upper bound federal
+          regulators have studied &mdash; and for comparison, the Eastern Range supported five
+          different rocket types in a single month in April 2026, a record that had stood for about
+          60 years. At 120 launches a year, Starship alone would be several times the traffic the
+          range has ever handled. The objections from ULA and Blue Origin are really about what
+          happens to everyone else's launch windows when one vehicle's operations close large
+          chunks of coastline and airspace.</p>
+      </details>
+
+      <details>
+        <summary>What NASA is buying with this rocket</summary>
+        <p>Starship is the lander NASA intends to use for a crewed Moon landing, and the current
+          plan is a stepwise one: Artemis 3 in 2027 has astronauts practicing docking in Earth
+          orbit with test versions of both SpaceX's lander and Blue Origin's Blue Moon, with a
+          landing attempt following on Artemis 4 as early as 2028. The Starship lander has to be
+          refueled in orbit first, which by SpaceX's own estimates takes somewhere between 10 and
+          20 tanker flights for a single lunar mission. Every one of those flights depends on the
+          same thing the Florida expansion is about: flying a lot, recovering the hardware, and
+          flying it again. Which is why the missing half of the landing record is the half that
+          matters most, and why it's worth watching Dec. 20 more closely than the parade at
+          39A.</p>
+      </details>
+
+      <details>
+        <summary>What Starbase is on paper now</summary>
+        <p>Starbase stopped being an informal name in 2025. Cameron County voters approved
+          incorporation on May 3, 2025, by 212 votes to 6, and the result made it a Type C
+          municipality with a mayor and a two-member council. That's a rocket company's real-estate
+          and test operation becoming an actual town with a government &mdash; which matters for
+          everything from road closures to who answers when a test anomaly rattles windows. It's
+          also the clearest example in this industry of a subculture turning into an institution.
+          The people who moved to Boca Chica to watch rockets became residents, then voters. This
+          week part of the work moved somewhere it can't be watched from a beach.</p>
+      </details>
+
+<script>
+(function () {
+  var NS = "orbitinsights-2026-12-18";
+  var BASE = "https://abacus.jasoncameron.dev";
+  var OPTS = [
+    ["capacity", "Right call — you build out the pad you need years before you need it"],
+    ["proof", "Scale before proof — the launch capacity is growing faster than the landing record"],
+    ["range", "It's about the range — Florida has the infrastructure Texas can't match"],
+    ["landing", "Neither — the only number that matters is whether a V3 booster comes back"]
+  ];
+  var box = document.getElementById("pollOpts");
+  var res = document.getElementById("pollResults");
+  var note = document.getElementById("pollNote");
+  var voted = null;
+  try { voted = localStorage.getItem("oi_poll_" + NS); } catch (e) {}
+
+  function render(opts) {
+    var total = opts.reduce(function (a, o) { return a + o.n; }, 0) || 1;
+    var html = "";
+    opts.forEach(function (o) {
+      var pct = Math.round(100 * o.n / total);
+      html += '<div class="poll-row"><div>' + o.label +
+        ' — <strong>' + pct + '%</strong>' +
+        (voted === o.key ? ' <span class="poll-mine">(your pick)</span>' : '') +
+        '</div><div class="poll-bar"><div class="poll-fill" style="width:' + pct + '%"></div></div></div>';
+    });
+    html += '<div class="poll-note">' + total + ' vote' + (total === 1 ? '' : 's') + ' so far.</div>';
+    res.innerHTML = html;
+    res.hidden = false;
+  }
+
+  function load() {
+    Promise.all(OPTS.map(function (o) {
+      return fetch(BASE + "/get/" + NS + "/" + o[0])
+        .then(function (r) { return r.json(); })
+        .then(function (d) { return { key: o[0], label: o[1], n: (d.value || 0) }; })
+        .catch(function () { return { key: o[0], label: o[1], n: 0 }; });
+    })).then(render).catch(function () {
+      note.textContent = "Poll is unreachable right now — reply to this email with your pick and I'll count it.";
+    });
+  }
+
+  function vote(key) {
+    fetch(BASE + "/hit/" + NS + "/" + key).catch(function () {});
+    voted = key;
+    try { localStorage.setItem("oi_poll_" + NS, key); } catch (e) {}
+    box.innerHTML = "";
+    load();
+  }
+
+  OPTS.forEach(function (o) {
+    var b = document.createElement("button");
+    b.className = "poll-btn";
+    b.textContent = o[1];
+    b.onclick = function () { vote(o[0]); };
+    box.appendChild(b);
+  });
+
+  if (voted) { box.innerHTML = '<div class="poll-note">You already voted — here\'s where it stands.</div>'; }
+  load();
+})();
+</script>
+
+</div>
+
+    <footer>
+      <p style="margin-bottom: 1rem;"><strong>💡 Want to see the patterns before they become obvious?</strong> <a href="/subscribe" style="color: var(--accent);">Join our newsletter →</a> I track the edges where space technology becomes infrastructure, where the money actually goes, and which missions the headlines walk straight past. Every Friday, insights that mainstream tech news completely misses.</p>
+      <p style="margin-top: 1rem; font-size: 0.9rem; color: var(--text-muted);">&copy; 2026 Orbit Insights. Exploring the cosmos, one insight at a time.</p>
+    </footer>
+  </div>
+</body>
+</html>

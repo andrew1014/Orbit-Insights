@@ -1,0 +1,57 @@
+[
+  {
+    "file": "booster24-ksc-0004.jpg",
+    "page": "https://images.nasa.gov/details/KSC-20261212-PH-SPX_0004",
+    "license": "Public domain (NASA / SpaceX)",
+    "artist": "NASA/SpaceX",
+    "desc": "Super Heavy Booster 24 on self-propelled modular transporters outside SpaceX's Gigabay at Kennedy Space Center, Florida, on Dec. 13, 2026, after arriving by barge from Starbase, Texas. It shipped without its 33 Raptor engines.",
+    "mime": "image/jpeg",
+    "src": "https://images-assets.nasa.gov/image/KSC-20261212-PH-SPX_0004/KSC-20261212-PH-SPX_0004~large.jpg",
+    "bytes": 348317,
+    "magic": "ffd8ff"
+  },
+  {
+    "file": "booster24-ksc-0001.jpg",
+    "page": "https://images.nasa.gov/details/KSC-20261212-PH-SPX_0001",
+    "license": "Public domain (NASA / SpaceX)",
+    "artist": "NASA/SpaceX",
+    "desc": "Sunrise over the Starship launch tower at Launch Complex 39A, Kennedy Space Center, November 2026, while SpaceX prepared the Florida pad for Starship's first launch from the Space Coast in early 2027.",
+    "mime": "image/jpeg",
+    "src": "https://images-assets.nasa.gov/image/KSC-20261212-PH-SPX_0001/KSC-20261212-PH-SPX_0001~large.jpg",
+    "bytes": 271669,
+    "magic": "ffd8ff"
+  },
+  {
+    "file": "apollo-4-lc39a-1967.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Apollo_4_liftoff_-_GPN-2006-000038.jpg",
+    "license": "Public domain (NASA)",
+    "artist": "NASA",
+    "desc": "Apollo 4 lifts off from Launch Complex 39A on Nov. 9, 1967 - the first launch from the pad that Starship's Florida booster now sits on.",
+    "mime": "image/jpeg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Apollo_4_liftoff_-_GPN-2006-000038.jpg/1920px-Apollo_4_liftoff_-_GPN-2006-000038.jpg",
+    "bytes": 1606812,
+    "magic": "ffd8ff"
+  },
+  {
+    "file": "starbase-tower-booster.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Tower_and_Booster.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Jenny Hautmann (for Supercluster)",
+    "desc": "A Super Heavy booster beside the launch tower at SpaceX's Starbase, Boca Chica, Texas, on March 13, 2023 - the site all 15 Starship flights have launched from.",
+    "mime": "image/jpeg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Tower_and_Booster.jpg/1920px-Tower_and_Booster.jpg",
+    "bytes": 1626136,
+    "magic": "ffd8ff"
+  },
+  {
+    "file": "starship-booster-catch-approach.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Starship_Booster_Return_on_Final_Approach_(54063904149).jpg",
+    "license": "CC BY 2.0",
+    "artist": "Steve Jurvetson",
+    "desc": "A Super Heavy booster on final approach to the launch tower during Starship's fifth flight test in October 2024 - the first time SpaceX caught a booster.",
+    "mime": "image/jpeg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Starship_Booster_Return_on_Final_Approach_%2854063904149%29.jpg/1920px-Starship_Booster_Return_on_Final_Approach_%2854063904149%29.jpg",
+    "bytes": 691511,
+    "magic": "ffd8ff"
+  }
+]
