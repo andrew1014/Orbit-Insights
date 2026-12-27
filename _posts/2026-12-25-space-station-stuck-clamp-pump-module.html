@@ -1,0 +1,510 @@
+---
+title: The Space Station Doesn't Need Heroes. It Needs Spares and a Pry Bar.
+date: 2026-12-25
+categories: space-tech, iss
+layout: null
+permalink: /2026/12/25/space-station-stuck-clamp-pump-module/
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Space Station Doesn't Need Heroes. It Needs Spares and a Pry Bar. - Orbit Insights</title>
+  <style>
+    :root {
+      --dark-bg: #0f0f0f;
+      --card-bg: #1a1a2e;
+      --accent: #00f2f2;
+      --accent-light: #00e6e6;
+      --text: #e0e0e0;
+      --text-muted: #aaaaaa;
+      --border: #2a3f5f;
+      --code-bg: #0d0d1f;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: var(--dark-bg);
+      color: var(--text);
+      font-family: 'Segoe UI', sans-serif;
+      line-height: 1.8;
+    }
+
+    .stars {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .star {
+      position: absolute;
+      width: 2px;
+      height: 2px;
+      background: #fff;
+      border-radius: 50%;
+    }
+
+    .star.slow { animation: twinkle-slow 3s infinite alternate; }
+    .star.medium { animation: twinkle-medium 2s infinite alternate; }
+    .star.fast { animation: twinkle-fast 1.2s infinite alternate; }
+    .star.large { width: 3px; height: 3px; }
+
+    @keyframes twinkle-slow { 0% { opacity: 0.1; } 100% { opacity: 0.5; } }
+    @keyframes twinkle-medium { 0% { opacity: 0.15; } 100% { opacity: 0.4; } }
+    @keyframes twinkle-fast { 0% { opacity: 0.2; } 100% { opacity: 0.45; } }
+
+    .container {
+      position: relative;
+      z-index: 1;
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 2rem;
+    }
+
+    header {
+      margin-bottom: 2rem;
+      padding-bottom: 2rem;
+      border-bottom: 2px solid var(--border);
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      color: var(--accent);
+      margin-bottom: 0.5rem;
+      text-shadow: 0 0 10px rgba(0, 242, 242, 0.3);
+    }
+
+    .meta {
+      display: flex;
+      gap: 2rem;
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+
+    .meta span { display: flex; align-items: center; gap: 0.5rem; }
+
+    .content h2 {
+      font-size: 1.6rem;
+      color: var(--accent-light);
+      margin: 2.5rem 0 1rem;
+      line-height: 1.3;
+    }
+
+    .content p { margin-bottom: 1.2rem; }
+    .content a { color: var(--accent); text-decoration: none; }
+    .content a:hover { text-decoration: underline; }
+
+    .highlight-box {
+      background: linear-gradient(135deg, rgba(0, 242, 242, 0.08), rgba(26, 26, 46, 0.6));
+      border-left: 4px solid var(--accent);
+      padding: 1.5rem;
+      margin: 2rem 0;
+      border-radius: 8px;
+      font-size: 1.05rem;
+    }
+
+    .highlight-box strong { color: var(--accent); }
+
+    footer {
+      margin-top: 3rem;
+      padding-top: 2rem;
+      border-top: 1px solid var(--border);
+      text-align: center;
+      color: var(--text-muted);
+    }
+
+    .back-link {
+      display: inline-block;
+      color: var(--accent);
+      text-decoration: none;
+      margin-bottom: 2rem;
+      transition: all 0.2s ease;
+    }
+
+    .back-link:hover { margin-right: -5px; color: var(--accent-light); }
+
+    strong { color: var(--accent-light); }
+
+    @media (max-width: 768px) {
+      .container { padding: 1rem; }
+      header h1 { font-size: 1.8rem; }
+      .meta { flex-direction: column; gap: 0.5rem; }
+    }
+
+    /* --- article media, collapsible depth, and poll --- */
+    figure { margin: 2.2rem 0; }
+    figure img { width: 100%; height: auto; display: block; border-radius: 10px;
+                 border: 1px solid var(--border); }
+    figcaption { font-size: 0.82rem; color: var(--text-muted); margin-top: 0.6rem;
+                 line-height: 1.5; }
+    figcaption a { color: var(--accent); text-decoration: none; }
+    .flight-card { background: var(--card-bg); border: 1px solid var(--border);
+                   border-radius: 10px; padding: 1.2rem 1.4rem; margin: 1.8rem 0; }
+    .flight-card ul { margin: 0; padding-left: 1.1rem; }
+    .flight-card li { margin-bottom: 0.55rem; }
+    details { background: var(--card-bg); border: 1px solid var(--border);
+              border-radius: 10px; padding: 0.9rem 1.2rem; margin: 1.1rem 0; }
+    details summary { cursor: pointer; font-weight: 600; color: var(--accent);
+                      list-style: none; }
+    details summary::-webkit-details-marker { display: none; }
+    details summary:before { content: "\25B8 "; }
+    details[open] summary:before { content: "\25BE "; }
+    details p { margin-top: 0.9rem; }
+    .poll { background: var(--card-bg); border: 1px solid var(--accent);
+            border-radius: 12px; padding: 1.4rem 1.5rem; margin: 2.4rem 0; }
+    .poll h3 { margin: 0 0 0.4rem; color: var(--accent); font-size: 1.15rem; }
+    .poll-sub { font-size: 0.9rem; color: var(--text-muted); margin: 0 0 1.1rem; }
+    .poll-btn { display: block; width: 100%; text-align: left; margin-bottom: 0.55rem;
+                padding: 0.7rem 1rem; background: #0d0d1f; color: var(--text);
+                border: 1px solid var(--border); border-radius: 8px;
+                font-size: 0.95rem; cursor: pointer; font-family: inherit;
+                transition: border-color 0.15s, background 0.15s; }
+    .poll-btn:hover { border-color: var(--accent); }
+    .poll-btn:disabled { cursor: default; opacity: 0.75; }
+    .poll-row { margin-bottom: 0.7rem; font-size: 0.92rem; }
+    .poll-bar { height: 9px; background: #0d0d1f; border-radius: 5px;
+                overflow: hidden; margin-top: 0.3rem; }
+    .poll-fill { height: 100%; background: var(--accent); width: 0; }
+    .poll-note { font-size: 0.82rem; color: var(--text-muted); margin: 0.9rem 0 0; }
+    .poll-mine { color: var(--accent); font-weight: 600; }
+  </style>
+</head>
+<body>
+  <div class="stars">
+    <div class="star slow" style="top: 10%; left: 5%;"></div>
+    <div class="star fast large" style="top: 15%; left: 25%; animation-delay: 0.5s;"></div>
+    <div class="star medium" style="top: 12%; left: 45%; animation-delay: 1s;"></div>
+    <div class="star slow" style="top: 18%; left: 70%; animation-delay: 1.5s;"></div>
+    <div class="star fast" style="top: 10%; left: 85%; animation-delay: 0.2s;"></div>
+
+    <div class="star medium" style="top: 35%; left: 15%; animation-delay: 2s;"></div>
+    <div class="star slow large" style="top: 40%; left: 35%; animation-delay: 2.5s;"></div>
+    <div class="star fast" style="top: 32%; left: 55%; animation-delay: 1.2s;"></div>
+    <div class="star medium" style="top: 45%; left: 75%; animation-delay: 0.8s;"></div>
+    <div class="star slow" style="top: 38%; left: 90%; animation-delay: 3s;"></div>
+
+    <div class="star fast" style="top: 62%; left: 10%; animation-delay: 1.8s;"></div>
+    <div class="star medium" style="top: 70%; left: 30%; animation-delay: 2.2s;"></div>
+    <div class="star slow large" style="top: 65%; left: 50%; animation-delay: 3.5s;"></div>
+    <div class="star fast" style="top: 75%; left: 68%; animation-delay: 0.6s;"></div>
+    <div class="star medium" style="top: 60%; left: 85%; animation-delay: 1.4s;"></div>
+
+    <div class="star slow" style="top: 88%; left: 20%; animation-delay: 2.8s;"></div>
+    <div class="star fast large" style="top: 90%; left: 75%; animation-delay: 0.9s;"></div>
+  </div>
+
+  <div class="container">
+    <a href="/" class="back-link">← Back to Orbit Insights</a>
+
+    <header>
+      <h1>The Space Station Doesn't Need Heroes. It Needs Spares and a Pry Bar.</h1>
+      <div class="meta">
+        <span>📅 December 25, 2026</span>
+        <span>📂 Space Tech Realism</span>
+      </div>
+    </header>
+
+    <div class="content">
+      <p style="font-size: 1.1rem; font-style: italic; color: var(--text-muted); margin-bottom: 2rem;">
+        One of the station's cooling loops died Monday. On Christmas Eve, two astronauts went
+        outside with pry bars to loosen a clamp &mdash; and lost. Sunday, they try again.
+      </p>
+
+      <h2>The short version</h2>
+
+      <div class="flight-card">
+        <ul>
+          <li><strong>What broke:</strong> Cooling <strong>Loop B</strong>, one of the station's two
+            external ammonia loops, shut down <strong>Monday, Dec. 21</strong>, when a circuit
+            breaker upstream of the pump tripped; two restarts failed.</li>
+          <li><strong>The cost:</strong> Non-essential gear was powered down in
+            <strong>Harmony, Columbus and Kibo</strong>; freezers holding research samples stayed
+            on. The crew shifted cooling loads onto Loop A.</li>
+          <li><strong>The response:</strong> A <strong>6-hour, 20-minute</strong> Christmas Eve
+            spacewalk. Anil Menon (NASA) and Joshua Kutryk (CSA) freed two of the failed pump's
+            four fluid lines, then hit a stuck clamp.</li>
+          <li><strong>Next:</strong> The same two go back out <strong>Sunday, Dec. 27, at 7:30
+            a.m. EST</strong>. A <strong>780-pound</strong> spare pump goes in if the clamp
+            cooperates. A third spacewalk on Dec. 29 is possible.</li>
+          <li><strong>Why it matters:</strong> The third pump module replacement ever, and
+            <strong>three spares</strong> are already in orbit &mdash; because you can't order
+            one.</li>
+        </ul>
+      </div>
+
+      <h2>What actually broke on Monday</h2>
+
+      <figure>
+        <img src="/assets/images/2026-12-25/iss-mosaic-2021.jpg"
+             alt="A mosaic of the International Space Station photographed from a Crew Dragon capsule during a fly-around, showing the full length of the truss structure with its solar arrays, radiators and docked modules against black space.">
+        <figcaption>The station from a Crew Dragon. The white panels at the truss ends are the
+          radiators. <em>Credit: NASA</em></figcaption>
+      </figure>
+
+      <p>Electronics inside are bolted to cold plates, where water carries their heat into ammonia.
+        The warmed ammonia is pumped through those big white radiators and radiated away as
+        infrared. Ammonia is toxic, which is why this repair happens outdoors.</p>
+
+      <p>With Loop B dead, one loop carried everything &mdash; no margin. A second failure before
+        the first was fixed could have forced NASA to shut down almost all operations in the U.S.
+        segment. That lost redundancy bought a Christmas repair.</p>
+
+      <div class="highlight-box">
+        <p>&ldquo;ETCS loop bravo has shut down. Looks like an RPC trip to the pump,&rdquo; Mission
+          Control radioed. After the second restart attempt: &ldquo;It didn't even attempt to
+          spin up at all. We're going to need to think about this one.&rdquo;</p>
+      </div>
+
+      <h2>Christmas Eve: four hours on one clamp</h2>
+
+      <p>Menon and Kutryk left the Quest airlock at 7:22 a.m. EST on Dec. 24 &mdash; Menon on the
+        Canadarm2 arm, Kutryk tethered to the port truss. Their job: disconnect five power and data
+        lines, three ammonia lines and a coolant line. Two ammonia lines had to go straight into a
+        jumper box, because as the station swings in and out of sunlight, pressure inside a sealed
+        line can break things.</p>
+
+      <p>They freed two of four fluid lines and three of five electrical connectors, broke torque on
+        the pump's bolts, and loosened the spare's. Then they hit a spool positioning device
+        &mdash; a clamp that keeps the connector aligned &mdash; and it would not budge. Not with
+        the usual tools. Not with pry bars, over roughly three hours.</p>
+
+      <p>Four hours in, Houston called it: stop, take photos, come back another day. Engineers spent
+        two days writing new procedures from those photos, including taking apart the bail handle
+        &mdash; the lever a gloved hand uses to release a pressurized line. Saturday evening, NASA
+        polled &ldquo;go.&rdquo; A $150-billion laboratory was stuck on one clamp, and the fix was a
+        human studying a picture.</p>
+
+      <figure>
+        <img src="/assets/images/2026-12-25/menon-christmas-eve-return.jpg"
+             alt="An astronaut in a white spacesuit with red stripes on the legs grips a handrail on the exterior of the space station, surrounded by truss hardware and cables, working his way back toward the Quest airlock.">
+        <figcaption>Anil Menon heads back to the Quest airlock at the end of the Christmas Eve
+          spacewalk. <em>Credit: NASA</em></figcaption>
+      </figure>
+
+      <h2>Third time. The spare was already up there.</h2>
+
+      <figure>
+        <img src="/assets/images/2026-12-25/garan-pump-module-transfer-2011.jpg"
+             alt="An astronaut anchored to the end of the Canadarm2 robotic arm carries a large white box-shaped pump module above the cloud-covered surface of Earth, with the space station's solar arrays and truss visible above him.">
+        <figcaption>Ron Garan rides Canadarm2 with a pump module in 2011 &mdash; the flight that
+          carried a failed station pump home. <em>Credit: NASA</em></figcaption>
+      </figure>
+
+      <p>This has happened twice before: three spacewalks in 2010, two in December 2013, when a
+        valve stuck on the 11th, the faulty unit came out on the 21st, and the spare went in on
+        Christmas Eve. &ldquo;The TCS loop seems to enjoy disrupting the holidays,&rdquo; NASA
+        Administrator Jared Isaacman wrote.</p>
+
+      <p>The spare is already up there, and has been for years. Three of them are aboard, because
+        NASA can't order a part &mdash; no next-day delivery, nobody to escalate to. So it flies a
+        warehouse and waits.</p>
+
+      <h2>The underground movement that already believes this</h2>
+
+      <figure>
+        <img src="/assets/images/2026-12-25/expedition75-holiday-portrait.jpg"
+             alt="Four astronauts wearing Christmas hats and a green elf hat pose with a small decorated tree inside the space station's Unity module, surrounded by equipment racks, ducts and laptops.">
+        <figcaption>Four Expedition 75 flight engineers in the Unity module. Seven people from three
+          agencies spent Christmas in orbit. <em>Credit: NASA</em></figcaption>
+      </figure>
+
+      <p>The first Repair Caf&eacute; ran in Amsterdam on Oct. 18, 2009, in a rented theatre room,
+        put on by a Dutch journalist named Martine Postma. Eighty or a hundred people came with
+        broken things. Fifteen years later there are close to <strong>4,000 community repair
+        groups</strong> worldwide, doing an estimated <strong>190,000 repairs a year</strong>.
+        iFixit, publishing repair guides since 2003, puts the principle plainly: if you bought it,
+        you own it, and you should be able to fix it.</p>
+
+      <p>NASA and those volunteers are running the same thesis from opposite ends. Keeping a machine
+        alive takes three things &mdash; the part, the documentation, and somebody willing to be
+        bored for four hours. Lose one and the machine is scrap, in Amsterdam or 250 miles up.
+        NASA's version makes the point harder to wave away:
+        <strong>the reason things last is almost never sentiment. It's spares and a manual.</strong></p>
+
+      <h2>Sunday, 7:30 a.m.</h2>
+
+      <figure>
+        <img src="/assets/images/2026-12-25/menon-spacewalk-aug-2026.jpg"
+             alt="An astronaut in a white spacesuit works on the exterior structure of the space station during a spacewalk, with a robotic arm and truss hardware alongside him and the blackness of space behind.">
+        <figcaption>Menon outside the station in August 2026, building a power-system kit on the S6
+          truss. <em>Credit: NASA</em></figcaption>
+      </figure>
+
+      <p>Spacewalk 103 is simple to write down: release the last two fluid lines, pull the failed
+        pump to a temporary stowage spot, and if time allows, bolt the 780-pound spare in place and
+        reconnect everything. Then controllers pressure the loop and check for leaks. If Sunday
+        runs out of time, Dec. 29 finishes it &mdash; the 288th and 289th spacewalks since assembly
+        began in 1998.</p>
+
+      <p>The ammonia sets the clock, too: the crew has to leave time for a long &ldquo;bake
+        out&rdquo; to purge their suits so nothing toxic rides back inside. So here's the honest read
+        of the week. The headline is a broken cooling system and a race against the clock. The work
+        is two people slowly working a clamp, hoping a lever designed in the 1990s cooperates this
+        time.</p>
+
+      <div class="poll" id="poll" style="margin: 2.5rem 0; padding: 1.25rem; border: 1px solid var(--border); border-radius: 12px; background: var(--card-bg);">
+        <p style="font-weight: 600; margin-bottom: 0.5rem;">The fix stalled on one stuck clamp while three spare pumps sat in orbit. What does that tell you?</p>
+        <p id="pollNote" style="font-size: 0.9rem; color: var(--text-muted); margin-bottom: 1rem;">
+          Design for repair worked, the hardware got old, or the hands are the whole point.</p>
+        <div id="pollOpts" style="display: flex; flex-direction: column; gap: 0.5rem;"></div>
+        <div id="pollResults" hidden style="margin-top: 1rem;"></div>
+      </div>
+
+      <h2>What I'd like to know</h2>
+
+      <p>Build the machine. Fly the spares. Write the procedure. Try it. Fail. Photograph the
+        failure. Rewrite the procedure. Try again on a Sunday morning. Nothing about that is
+        heroic, and it's the most impressive thing in the story.</p>
+
+      <p>Everything we do in space next &mdash; lunar habitats, fuel depots, Mars &mdash; is this
+        problem at a bigger scale. Not &ldquo;can we get there.&rdquo; &ldquo;Can we keep it running
+        with nobody nearby to call.&rdquo;</p>
+
+      <p>So tell me: what's the oldest thing you own that still works because somebody kept fixing
+        it? I read every reply.</p>
+
+      <p style="margin-top: 2rem;">&mdash; Marcus</p>
+
+      <details>
+        <summary>The two previous pump replacements, and the one that came home</summary>
+        <p>NASA has done this twice before, and the durations are instructive. In 2010, replacing a
+          failed ammonia pump module took three spacewalks. In December 2013, a flow control valve
+          inside a pump stuck in the wrong position on Dec. 11; Rick Mastracchio and Mike Hopkins
+          removed the faulty unit on Dec. 21 in a 5-hour, 28-minute walk, and installed the
+          replacement on Dec. 24 in a walk of roughly seven and a half hours. The spare they used
+          was already sitting on an external stowage platform on the station's truss &mdash; the same
+          prepositioning strategy in play right now. And there's a coda: in July 2011, on the very
+          last shuttle mission, Ron Garan and Mike Fossum spent their first task transferring a
+          failed station pump module from its storage platform into Atlantis's payload bay to bring
+          home. Bought and flown up by a shuttle, carted back down by a shuttle, and redesigned
+          around ever since.</p>
+      </details>
+
+      <details>
+        <summary>Why one failed loop becomes a station-wide problem</summary>
+        <p>The two loops are redundant by design, and that redundancy is the point. With one loop
+          down, teams on the ground immediately powered down non-essential equipment &mdash; mainly
+          in the Harmony, Columbus and Kibo modules &mdash; to reduce how much heat the remaining
+          loop had to carry. They prioritized life support, critical electrical systems and science
+          hardware, including freezers preserving research samples. The crew also reconfigured
+          jumper cables to shift additional cooling loads onto Loop A. Nothing about that sequence
+          was improvised; it's a pre-written procedure for a scenario NASA has planned for since the
+          loops were installed. The genuinely urgent problem was the loss of a backup: with only one
+          loop, a second failure would have forced the shutdown of almost all operations in the U.S.
+          segment and could have triggered an early return to Earth. That is why managers wanted
+          this fixed through Christmas rather than in January &mdash; not because anyone aboard was
+          in immediate danger.</p>
+      </details>
+
+      <details>
+        <summary>What a pump module actually is, and why swapping one takes days</summary>
+        <p>A pump module is the heart of the loop: a box of pumps, valves and plumbing that pushes
+          ammonia around the outside of the station. Swapping one is a disconnection job at a brutal
+          level of precision. The crew had to release five power and data lines, three 1.5-inch
+          ammonia lines and one half-inch coolant line &mdash; and two of the ammonia lines must be
+          connected to a &ldquo;jumper box&rdquo; almost immediately, because as the station moves
+          into and out of sunlight the pressure inside a sealed ammonia line can swing to extremes.
+          Get that sequence wrong and you're managing a toxic, pressurized fluid by hand, in a suit,
+          in a vacuum. The old pump then has to be lugged clear on a grapple bar, temporarily stowed
+          somewhere it won't interfere with the rest of the station, the spare installed and secured
+          with bolts, lines reconnected, and the whole loop pressure-tested for leaks before anyone
+          trusts it. Every one of those steps is why this is being handled by hand rather than by a
+          robot: the connectors are designed for gloved human hands, with levers and alignment
+          clamps, because that was the only option when the hardware was specified.</p>
+      </details>
+
+      <details>
+        <summary>Where the leftover uncertainty is, plainly</summary>
+        <p>Two things are genuinely unproven right now. First, nobody knows whether the clamp will
+          release on Sunday; ground teams have developed several procedures to try, including
+          disassembling part of the bail handle, and they will not know which works until someone is
+          outside with it. Second, if Sunday's walk burns its time on the clamp, the installation
+          slips to the third spacewalk on Dec. 29 &mdash; available, but not free: more crew time,
+          more suit consumables, more days the station runs on a single cooling loop. There is also a
+          quiet question nobody at NASA is framing as a question, which is what a third failure of
+          the same class of hardware across sixteen years says about a pump design from the 1990s
+          that is now being maintained into the station's final years.</p>
+      </details>
+
+<script>
+(function () {
+  var NS = "orbitinsights-2026-12-25";
+  var BASE = "https://abacus.jasoncameron.dev";
+  var OPTS = [
+    ["spares", "Design for repair worked — the spare pump was already up there waiting"],
+    ["ageing", "It's a warning — a 1990s pump is now a holiday emergency"],
+    ["hands", "Hands beat automation — a human with a pry bar is still the best tool in orbit"],
+    ["normal", "Nothing new — space hardware has always been fixed by hand"]
+  ];
+  var box = document.getElementById("pollOpts");
+  var res = document.getElementById("pollResults");
+  var note = document.getElementById("pollNote");
+  var voted = null;
+  try { voted = localStorage.getItem("oi_poll_" + NS); } catch (e) {}
+
+  function render(opts) {
+    var total = opts.reduce(function (a, o) { return a + o.n; }, 0) || 1;
+    var html = "";
+    opts.forEach(function (o) {
+      var pct = Math.round(100 * o.n / total);
+      html += '<div class="poll-row"><div>' + o.label +
+        ' — <strong>' + pct + '%</strong>' +
+        (voted === o.key ? ' <span class="poll-mine">(your pick)</span>' : '') +
+        '</div><div class="poll-bar"><div class="poll-fill" style="width:' + pct + '%"></div></div></div>';
+    });
+    html += '<div class="poll-note">' + total + ' vote' + (total === 1 ? '' : 's') + ' so far.</div>';
+    res.innerHTML = html;
+    res.hidden = false;
+  }
+
+  function load() {
+    Promise.all(OPTS.map(function (o) {
+      return fetch(BASE + "/get/" + NS + "/" + o[0])
+        .then(function (r) { return r.json(); })
+        .then(function (d) { return { key: o[0], label: o[1], n: (d.value || 0) }; })
+        .catch(function () { return { key: o[0], label: o[1], n: 0 }; });
+    })).then(render).catch(function () {
+      note.textContent = "Poll is unreachable right now — reply to this email with your pick and I'll count it.";
+    });
+  }
+
+  function vote(key) {
+    fetch(BASE + "/hit/" + NS + "/" + key).catch(function () {});
+    voted = key;
+    try { localStorage.setItem("oi_poll_" + NS, key); } catch (e) {}
+    box.innerHTML = "";
+    load();
+  }
+
+  OPTS.forEach(function (o) {
+    var b = document.createElement("button");
+    b.className = "poll-btn";
+    b.textContent = o[1];
+    b.onclick = function () { vote(o[0]); };
+    box.appendChild(b);
+  });
+
+  if (voted) { box.innerHTML = '<div class="poll-note">You already voted — here\'s where it stands.</div>'; }
+  load();
+})();
+</script>
+
+</div>
+
+    <footer>
+      <p style="margin-bottom: 1rem;"><strong>💡 Want to see the patterns before they become obvious?</strong> <a href="/subscribe" style="color: var(--accent);">Join our newsletter →</a> I track the edges where space technology becomes infrastructure, where the money actually goes, and which missions the headlines walk straight past. Every Friday, insights that mainstream tech news completely misses.</p>
+      <p style="margin-top: 1rem; font-size: 0.9rem; color: var(--text-muted);">&copy; 2026 Orbit Insights. Exploring the cosmos, one insight at a time.</p>
+    </footer>
+  </div>
+</body>
+</html>

@@ -1,0 +1,57 @@
+[
+  {
+    "file": "menon-christmas-eve-return.jpg",
+    "page": "https://www.nasa.gov/blogs/spacestation/2026/12/24/astronauts-complete-first-spacewalk-for-thermal-repairs/",
+    "license": "Public domain (NASA)",
+    "artist": "NASA",
+    "desc": "NASA astronaut Anil Menon, spacesuit with red stripes, grasps a handrail on the International Space Station as he translates back to the Quest airlock to conclude the Christmas Eve spacewalk on Dec. 24, 2026 (U.S. spacewalk 102).",
+    "mime": "image/jpeg",
+    "src": "https://www.nasa.gov/wp-content/uploads/2026/12/blog-menon-useva-102-122426.jpg",
+    "bytes": 779268,
+    "magic": "ffd8ff"
+  },
+  {
+    "file": "expedition75-holiday-portrait.jpg",
+    "page": "https://images.nasa.gov/details/iss075e0311075",
+    "license": "Public domain (NASA)",
+    "artist": "NASA",
+    "desc": "Four Expedition 75 flight engineers pose for a festive holiday portrait aboard the International Space Station's Unity module on Dec. 14, 2026. From left: NASA astronauts Jessica Watkins and Luke Delaney, CSA astronaut Joshua Kutryk, and NASA astronaut Anil Menon.",
+    "mime": "image/jpeg",
+    "src": "https://images-assets.nasa.gov/image/iss075e0311075/iss075e0311075~large.jpg",
+    "bytes": 392569,
+    "magic": "ffd8ff"
+  },
+  {
+    "file": "garan-pump-module-transfer-2011.jpg",
+    "page": "https://images.nasa.gov/details/s135e007515",
+    "license": "Public domain (NASA)",
+    "artist": "NASA",
+    "desc": "NASA astronaut Ron Garan, Expedition 28 flight engineer, with his feet secured on a restraint on Canadarm2, carries a pump module during the six-and-a-half-hour spacewalk on July 12, 2011 (STS-135 EVA 1), which transferred a failed station pump module toward Atlantis' payload bay.",
+    "mime": "image/jpeg",
+    "src": "https://images-assets.nasa.gov/image/s135e007515/s135e007515~large.jpg",
+    "bytes": 269678,
+    "magic": "ffd8ff"
+  },
+  {
+    "file": "menon-spacewalk-aug-2026.jpg",
+    "page": "https://images.nasa.gov/details/iss075e0003359",
+    "license": "Public domain (NASA)",
+    "artist": "NASA",
+    "desc": "NASA astronaut and Expedition 75 flight engineer Anil Menon conducts a spacewalk on Aug. 6, 2026 to prepare the International Space Station for future power system upgrades, working on the Starboard 6 truss segment.",
+    "mime": "image/jpeg",
+    "src": "https://images-assets.nasa.gov/image/iss075e0003359/iss075e0003359~large.jpg",
+    "bytes": 199870,
+    "magic": "ffd8ff"
+  },
+  {
+    "file": "iss-mosaic-2021.jpg",
+    "page": "https://www.nasa.gov/blogs/spacestation/2026/12/21/nasa-troubleshooting-space-station-thermal-system-issue/",
+    "license": "Public domain (NASA)",
+    "artist": "NASA",
+    "desc": "Mosaic of the International Space Station pictured from the SpaceX Crew Dragon Endeavour during a fly-around following its undocking from the Harmony module's space-facing port on Nov. 8, 2021.",
+    "mime": "image/jpeg",
+    "src": "https://www.nasa.gov/wp-content/uploads/2026/12/jsc2021e064216-alt.jpg",
+    "bytes": 394153,
+    "magic": "ffd8ff"
+  }
+]
